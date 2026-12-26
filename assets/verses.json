@@ -1,0 +1,3329 @@
+{
+ "notice": "Tanzil Quran Text. Copyright (C) 2007-2021 Tanzil Project. License: Creative Commons Attribution 3.0. This copy of the Quran text is carefully produced, highly verified and continuously monitored by a group of specialists in Tanzil Project. TERMS OF USE: Permission is granted to copy and distribute verbatim copies of this text, but CHANGING IT IS NOT ALLOWED. This Quran text can be used in any website or application, provided that its source (Tanzil Project) is clearly indicated, and a link is made to tanzil.net to enable users to keep track of changes. This copyright notice shall be included in all verbatim copies of the text, and shall be reproduced appropriately in all files derived from or containing substantial portion of this text. Please check updates at: http://tanzil.net/updates/",
+ "source": "Kementerian Agama RI · QuranEnc.com · indonesian_affairs v1.0.1 · https://quranenc.com/en/browse/indonesian_affairs/",
+ "verses": [
+  {
+   "id": "23:1",
+   "name": "Al-Mu'minun",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قَدْ أَفْلَحَ ٱلْمُؤْمِنُونَ",
+   "text": "Sungguh beruntung orang-orang yang beriman,",
+   "display": "Sungguh beruntung orang-orang yang beriman,",
+   "sourceCode": 0,
+   "en": "The believers have truly succeeded.",
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "1:6",
+   "name": "Al-Fatihah",
+   "arabic": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+   "text": "Tunjukilah kami jalan yang lurus,2)",
+   "notes": "*2) Jalan yang lurus, yaitu jalan hidup yang benar, yang dapat membuat bahagia di dunia dan di akhirat.",
+   "display": "Tunjukilah kami jalan yang lurus,",
+   "sourceCode": 0,
+   "en": "Guide us along the straight path.",
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "26:80",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+   "text": "dan apabila aku sakit, Dialah yang menyembuhkan aku,",
+   "display": "dan apabila aku sakit, Dialah yang menyembuhkan aku,",
+   "sourceCode": 0,
+   "en": "When I fall ill, it is He who heals me.",
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "20:114",
+   "name": "Taha",
+   "arabic": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+   "text": "Maka Mahatinggi Allah, Raja yang sebenar-benarnya. Dan janganlah engkau (Muhammad) tergesa-gesa (membaca) Al-Qur`an sebelum selesai diwahyukan kepadamu,525) dan katakanlah, \"Ya Tuhanku, tambahkanlah ilmu kepadaku.\"",
+   "notes": "*525) Nabi Muhammad -ṣallallāhu 'alaihi wa sallam- dilarang oleh Allah menirukan bacaan Jibril -'alaihissalām- kalimat demi kalimat sebelum Jibril -'alaihissalām- selesai membacakannya, agar Nabi Muhammad -ṣallallāhu 'alaihi wa sallam- menghafal dan memahami betul-betul ayat yang diturunkan.",
+   "quote": "Ya Tuhanku, tambahkanlah ilmu kepadaku.",
+   "phrase": "رَّبِّ زِدْنِى عِلْمًا",
+   "sourceCode": 0,
+   "en": "My Lord, increase me in knowledge.",
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "1:2",
+   "name": "Al-Fatihah",
+   "arabic": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "text": "Segala puji bagi Allah, Tuhan seluruh alam,",
+   "display": "Segala puji bagi Allah, Tuhan seluruh alam,",
+   "sourceCode": 0,
+   "en": "All praise belongs to Allah, Lord of all worlds.",
+   "moods": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "3:139",
+   "name": "Ali Imran",
+   "arabic": "وَلَا تَهِنُوا۟ وَلَا تَحْزَنُوا۟ وَأَنتُمُ ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
+   "text": "Dan janganlah kamu (merasa) lemah, dan jangan (pula) bersedih hati, sebab kamu paling tinggi (derajatnya), jika kamu orang beriman.",
+   "quote": "Dan janganlah kamu (merasa) lemah, dan jangan (pula) bersedih hati",
+   "phrase": "وَلَا تَهِنُوا۟ وَلَا تَحْزَنُوا۟",
+   "sourceCode": 0,
+   "en": "Do not lose heart or grieve.",
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "2:186",
+   "name": "Al-Baqarah",
+   "arabic": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+   "text": "Dan apabila hamba-hamba-Ku bertanya kepadamu (Muhammad) tentang Aku, maka sesungguhnya Aku dekat. Aku kabulkan permohonan orang yang berdoa apabila dia berdoa kepada-Ku. Hendaklah mereka itu memenuhi (perintah)-Ku dan beriman kepada-Ku, agar mereka memperoleh kebenaran.",
+   "quote": "Aku kabulkan permohonan orang yang berdoa apabila dia berdoa kepada-Ku.",
+   "phrase": "أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ",
+   "sourceCode": 0,
+   "en": "I answer the prayer of the one who calls upon Me.",
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "2:286",
+   "name": "Al-Baqarah",
+   "arabic": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+   "text": "Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya. Dia mendapat (pahala) dari kebajikan yang dikerjakannya dan dia mendapat (siksa) dari (kejahatan) yang diperbuatnya. (Mereka berdoa), \"Ya Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami melakukan kesalahan. Ya Tuhan kami, janganlah Engkau bebani kami dengan beban yang berat sebagaimana Engkau bebankan kepada orang-orang sebelum kami. Ya Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tidak sanggup kami memikulnya. Maafkanlah kami, ampunilah kami, dan rahmatilah kami. Engkaulah pelindung kami, maka tolonglah kami menghadapi orang-orang kafir.\"",
+   "quote": "Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya.",
+   "phrase": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+   "sourceCode": 0,
+   "en": "Allah does not burden a soul beyond its capacity.",
+   "moods": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "74:7",
+   "name": "Al-Muddassir",
+   "arabic": "وَلِرَبِّكَ فَٱصْبِرْ",
+   "text": "Dan karena Tuhanmu, bersabarlah.",
+   "display": "Dan karena Tuhanmu, bersabarlah.",
+   "sourceCode": 0,
+   "en": "Be patient for the sake of your Lord.",
+   "moods": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "91:9",
+   "name": "Asy-Syams",
+   "arabic": "قَدْ أَفْلَحَ مَن زَكَّىٰهَا",
+   "text": "Sungguh beruntung orang yang menyucikannya (jiwa itu).",
+   "display": "Sungguh beruntung orang yang menyucikannya (jiwa itu).",
+   "sourceCode": 0,
+   "en": "Successful indeed is the one who purifies the soul.",
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "93:11",
+   "name": "Ad-Duha",
+   "arabic": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ",
+   "text": "Dan terhadap nikmat Tuhanmu, hendaklah engkau nyatakan (dengan bersyukur).",
+   "display": "Dan terhadap nikmat Tuhanmu, hendaklah engkau nyatakan (dengan bersyukur).",
+   "sourceCode": 0,
+   "en": "Speak gratefully of the blessings of your Lord.",
+   "moods": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "2:216",
+   "name": "Al-Baqarah",
+   "arabic": "كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ وَهُوَ كُرْهٌ لَّكُمْ وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًٔا وَهُوَ خَيْرٌ لَّكُمْ وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًٔا وَهُوَ شَرٌّ لَّكُمْ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ",
+   "text": "Diwajibkan atas kamu berperang, padahal itu tidak menyenangkan bagimu. Tetapi boleh jadi kamu tidak menyenangi sesuatu, padahal itu baik bagimu, dan boleh jadi kamu menyukai sesuatu, padahal itu tidak baik bagimu. Allah mengetahui, sedang kamu tidak mengetahui.",
+   "quote": "Allah mengetahui, sedang kamu tidak mengetahui.",
+   "phrase": "وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ",
+   "sourceCode": 0,
+   "en": "Allah knows, while you do not know.",
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "2:152",
+   "name": "Al-Baqarah",
+   "arabic": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+   "text": "Maka ingatlah kepada-Ku, Aku pun akan ingat kepadamu.50) Bersyukurlah kepada-Ku, dan janganlah kamu ingkar kepada-Ku.",
+   "notes": "*50) Aku limpahkan rahmat dan ampunan kepadamu.",
+   "quote": "Maka ingatlah kepada-Ku, Aku pun akan ingat kepadamu.",
+   "phrase": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ",
+   "sourceCode": 0,
+   "en": "Remember Me, and I will remember you.",
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "70:5",
+   "name": "Al-Ma'arij",
+   "arabic": "فَٱصْبِرْ صَبْرًا جَمِيلًا",
+   "text": "Maka bersabarlah engkau (Muhammad) dengan kesabaran yang baik.",
+   "display": "Maka bersabarlah engkau (Muhammad) dengan kesabaran yang baik.",
+   "sourceCode": 0,
+   "en": "Be patient, Muhammad, with beautiful patience.",
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "20:25",
+   "name": "Taha",
+   "arabic": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+   "text": "Dia (Musa) berkata, \"Ya Tuhanku, lapangkanlah dadaku,511)",
+   "notes": "*511) Nabi Musa -'alaihissalām- memohon kepada Allah agar dadanya dilapangkan untuk menghadapi Fir'aun yang terkenal sebagai seorang raja yang kejam.",
+   "quote": "Ya Tuhanku, lapangkanlah dadaku",
+   "phrase": "رَبِّ ٱشْرَحْ لِى صَدْرِى",
+   "sourceCode": 0,
+   "en": "My Lord, open my heart.",
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "78:9",
+   "name": "An-Naba",
+   "arabic": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا",
+   "text": "dan Kami menjadikan tidurmu untuk istirahat,",
+   "display": "dan Kami menjadikan tidurmu untuk istirahat,",
+   "sourceCode": 0,
+   "en": "We made your sleep a time of rest.",
+   "moods": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "2:153",
+   "name": "Al-Baqarah",
+   "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+   "text": "Wahai orang-orang yang beriman! Mohonlah pertolongan (kepada Allah) dengan sabar dan salat. Sungguh, Allah beserta orang-orang yang sabar.",
+   "quote": "Sungguh, Allah beserta orang-orang yang sabar.",
+   "phrase": "إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+   "sourceCode": 0,
+   "en": "Allah is with those who are patient.",
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "40:60",
+   "name": "Gafir",
+   "arabic": "وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ إِنَّ ٱلَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِى سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+   "text": "Dan Tuhanmu berfirman, \"Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu. Sesungguhnya orang-orang yang sombong tidak mau menyembah-Ku akan masuk neraka Jahanam dalam keadaan hina dina.\"",
+   "quote": "Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu.",
+   "phrase": "ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ",
+   "sourceCode": 0,
+   "en": "Call upon Me, and I will answer you.",
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "55:60",
+   "name": "Ar-Rahman",
+   "arabic": "هَلْ جَزَآءُ ٱلْإِحْسَٰنِ إِلَّا ٱلْإِحْسَٰنُ",
+   "text": "Tidak ada balasan untuk kebaikan selain kebaikan (pula).",
+   "display": "Tidak ada balasan untuk kebaikan selain kebaikan (pula).",
+   "sourceCode": 0,
+   "en": "Is there any reward for goodness other than goodness?",
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "3:134",
+   "name": "Ali Imran",
+   "arabic": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+   "text": "(yaitu) orang yang berinfak, baik di waktu lapang maupun sempit, dan orang-orang yang menahan amarahnya dan memaafkan (kesalahan) orang lain. Dan Allah mencintai orang yang berbuat kebaikan,",
+   "quote": "Dan Allah mencintai orang yang berbuat kebaikan",
+   "phrase": "وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+   "sourceCode": 0,
+   "en": "Allah loves those who do good.",
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "49:10",
+   "name": "Al-Hujurat",
+   "arabic": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+   "text": "Sesungguhnya orang-orang mukmin itu bersaudara, karena itu damaikanlah antara kedua saudaramu (yang berselisih) dan bertakwalah kepada Allah agar kamu mendapat rahmat.",
+   "quote": "Sesungguhnya orang-orang mukmin itu bersaudara",
+   "phrase": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ",
+   "sourceCode": 0,
+   "en": "The believers are brothers.",
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "92:12",
+   "name": "Al-Lail",
+   "arabic": "إِنَّ عَلَيْنَا لَلْهُدَىٰ",
+   "text": "Sesungguhnya Kami lah yang memberi petunjuk,",
+   "display": "Sesungguhnya Kami lah yang memberi petunjuk,",
+   "sourceCode": 0,
+   "en": "It is for Us to show the way.",
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "93:3",
+   "name": "Ad-Duha",
+   "arabic": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+   "text": "Tuhanmu tidak meninggalkan engkau (Muhammad) dan tidak (pula) membencimu.910)",
+   "notes": "*910) Ketika turunnya wahyu kepada Nabi Muhammad -ṣallallāhu 'alaihi wa sallam- terhenti untuk sementara waktu, orang-orang musyrik berkata, \"Tuhannya (Muhammad) telah meninggalkannya dan benci kepadanya.\" Maka turunlah ayat ini untuk membantah perkataan orang-orang musyrik.",
+   "display": "Tuhanmu tidak meninggalkan engkau (Muhammad) dan tidak (pula) membencimu.",
+   "sourceCode": 0,
+   "en": "Your Lord has neither forsaken you, Muhammad, nor hated you.",
+   "moods": [
+    0,
+    6
+   ]
+  },
+  {
+   "id": "93:9",
+   "name": "Ad-Duha",
+   "arabic": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+   "text": "Maka terhadap anak yatim janganlah engkau berlaku sewenang-wenang.",
+   "display": "Maka terhadap anak yatim janganlah engkau berlaku sewenang-wenang.",
+   "sourceCode": 0,
+   "en": "Do not mistreat the orphan.",
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "53:39",
+   "name": "An-Najm",
+   "arabic": "وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+   "text": "dan bahwa manusia hanya memperoleh apa yang telah diusahakannya,",
+   "display": "dan bahwa manusia hanya memperoleh apa yang telah diusahakannya,",
+   "sourceCode": 0,
+   "en": "A person will have only what they strive for.",
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "39:53",
+   "name": "Az-Zumar",
+   "arabic": "قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+   "text": "Katakanlah, \"Wahai hamba-hamba-Ku yang melampaui batas terhadap diri mereka sendiri! Janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa-dosa765) semuanya. Sungguh, Dialah Yang Maha Pengampun, Maha Penyayang.",
+   "notes": "*765)Lihat surah An-Nisā` (4) : 48, kecuali dosa syirik.",
+   "quote": "Janganlah kamu berputus asa dari rahmat Allah.",
+   "phrase": "لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ",
+   "sourceCode": 0,
+   "en": "Do not despair of the mercy of Allah.",
+   "moods": [
+    0,
+    6
+   ]
+  },
+  {
+   "id": "96:1",
+   "name": "Al-Alaq",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+   "text": "Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan.",
+   "display": "Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan.",
+   "sourceCode": 0,
+   "en": "Read in the name of your Lord who created.",
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "94:8",
+   "name": "Al-Insyirah",
+   "arabic": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+   "text": "dan hanya kepada Tuhanmulah engkau berharap.",
+   "display": "dan hanya kepada Tuhanmulah engkau berharap.",
+   "sourceCode": 0,
+   "en": "Place your hope in your Lord alone.",
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "2:45",
+   "name": "Al-Baqarah",
+   "arabic": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَٰشِعِينَ",
+   "text": "Dan mohonlah pertolongan (kepada Allah) dengan sabar dan salat. Dan (salat) itu sungguh berat, kecuali bagi orang-orang yang khusyuk,",
+   "quote": "Dan mohonlah pertolongan (kepada Allah) dengan sabar dan salat.",
+   "phrase": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ",
+   "sourceCode": 0,
+   "en": "Seek help through patience and prayer.",
+   "moods": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": "3:173",
+   "name": "Ali Imran",
+   "arabic": "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدْ جَمَعُوا۟ لَكُمْ فَٱخْشَوْهُمْ فَزَادَهُمْ إِيمَٰنًا وَقَالُوا۟ حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ",
+   "text": "(Yaitu) orang-orang (yang menaati Allah dan Rasul) yang ketika ada orang-orang mengatakan kepadanya, \"Orang-orang (Quraisy) telah mengumpulkan pasukan untuk menyerang kamu, karena itu takutlah kepada mereka,\" ternyata (ucapan) itu menambah (kuat) iman mereka dan mereka menjawab, \"Cukuplah Allah (menjadi penolong) bagi kami dan Dia sebaik-baik pelindung.\"",
+   "quote": "Cukuplah Allah (menjadi penolong) bagi kami dan Dia sebaik-baik pelindung.",
+   "phrase": "حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ",
+   "sourceCode": 0,
+   "en": "Allah is enough for us, and He is the best protector.",
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "13:28",
+   "name": "Ar-Ra'd",
+   "arabic": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+   "text": "(yaitu) orang-orang yang beriman dan hati mereka menjadi tenteram dengan mengingat Allah. Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram.",
+   "quote": "Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram.",
+   "phrase": "أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+   "sourceCode": 0,
+   "en": "Surely, in remembering Allah hearts find peace.",
+   "moods": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "14:7",
+   "name": "Ibrahim",
+   "arabic": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌ",
+   "text": "Dan (ingatlah) ketika Tuhanmu memaklumkan, \"Sesungguhnya jika kamu bersyukur, niscaya Aku akan menambah (nikmat) kepadamu, tetapi jika kamu mengingkari (nikmat-Ku), maka pasti azab-Ku sangat berat.\"",
+   "quote": "Sesungguhnya jika kamu bersyukur, niscaya Aku akan menambah (nikmat) kepadamu",
+   "phrase": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+   "sourceCode": 0,
+   "en": "If you are grateful, I will surely give you more.",
+   "moods": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "3:159",
+   "name": "Ali Imran",
+   "arabic": "فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+   "text": "Maka berkat rahmat Allah engkau (Muhammad) berlaku lemah lembut terhadap mereka. Sekiranya engkau bersikap keras dan berhati kasar, tentulah mereka menjauhkan diri dari sekitarmu. Karena itu maafkanlah mereka dan mohonkanlah ampunan untuk mereka, dan bermusyawarahlah dengan mereka dalam urusan itu.160) Kemudian, apabila engkau telah membulatkan tekad, maka bertawakallah kepada Allah. Sungguh, Allah mencintai orang yang bertawakal.",
+   "notes": "160) Urusan peperangan dan hal-hal duniawi lainnya, seperti urusan politik, ekonomi, kemasyarakatan dan lain-lain.",
+   "quote": "Sungguh, Allah mencintai orang yang bertawakal.",
+   "phrase": "إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+   "sourceCode": 0,
+   "en": "Allah loves those who put their trust in Him.",
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "51:56",
+   "name": "Az-Zariyat",
+   "arabic": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ",
+   "text": "Aku tidak menciptakan jin dan manusia melainkan agar mereka beribadah kepada-Ku.",
+   "display": "Aku tidak menciptakan jin dan manusia melainkan agar mereka beribadah kepada-Ku.",
+   "sourceCode": 0,
+   "en": "I created jinn and humankind only to worship Me.",
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "108:1",
+   "name": "Al-Kausar",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+   "text": "Sungguh, Kami telah memberimu (Muhammad) nikmat yang banyak.",
+   "display": "Sungguh, Kami telah memberimu (Muhammad) nikmat yang banyak.",
+   "sourceCode": 0,
+   "en": "We have given you, Muhammad, abundant blessings.",
+   "moods": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "94:6",
+   "name": "Al-Insyirah",
+   "arabic": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "text": "sesungguhnya bersama kesulitan ada kemudahan.",
+   "display": "sesungguhnya bersama kesulitan ada kemudahan.",
+   "sourceCode": 0,
+   "en": "With hardship comes ease.",
+   "moods": [
+    0,
+    6
+   ]
+  },
+  {
+   "id": "9:40",
+   "name": "At-Taubah",
+   "arabic": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+   "text": "Jika kamu tidak menolongnya (Muhammad), sesungguhnya Allah telah menolongnya (yaitu) ketika orang-orang kafir mengusirnya (dari Mekkah); sedang dia salah satu dari dua orang ketika keduanya berada dalam gua, ketika itu dia berkata kepada sahabatnya, \"Janganlah engkau bersedih, sesungguhnya Allah bersama kita.\" Maka Allah menurunkan ketenangan kepadanya (Muhammad) dan membantu dengan bala tentara (malaikat-malaikat) yang tidak terlihat olehmu, dan Dia menjadikan seruan orang-orang kafir itu rendah. Dan firman Allah itulah yang tinggi. Allah Mahaperkasa, Mahabijaksana.",
+   "quote": "Janganlah engkau bersedih, sesungguhnya Allah bersama kita.",
+   "phrase": "لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا",
+   "sourceCode": 0,
+   "en": "Do not grieve. Allah is with us.",
+   "moods": [
+    0,
+    6
+   ]
+  },
+  {
+   "id": "112:2",
+   "name": "Al-Ikhlas",
+   "arabic": "ٱللَّهُ ٱلصَّمَدُ",
+   "text": "Allah tempat meminta segala sesuatu.",
+   "display": "Allah tempat meminta segala sesuatu.",
+   "sourceCode": 0,
+   "en": "Allah is the One on whom all depend.",
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "55:13",
+   "name": "Ar-Rahman",
+   "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "text": "Maka nikmat Tuhanmu yang manakah yang kamu dustakan?",
+   "display": "Maka nikmat Tuhanmu yang manakah yang kamu dustakan?",
+   "sourceCode": 0,
+   "en": "Which of your Lord’s blessings will you both deny?",
+   "moods": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "65:7",
+   "name": "At-Talaq",
+   "arabic": "لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِۦ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُۥ فَلْيُنفِقْ مِمَّآ ءَاتَىٰهُ ٱللَّهُ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا مَآ ءَاتَىٰهَا سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍ يُسْرًا",
+   "text": "Hendaklah orang yang mempunyai keluasan memberi nafkah menurut kemampuannya, dan orang yang terbatas rezekinya, hendaklah memberi nafkah dari harta yang diberikan Allah kepadanya. Allah tidak membebani seseorang melainkan (sesuai) dengan apa yang diberikan Allah kepadanya. Allah kelak akan memberikan kelapangan setelah kesempitan.",
+   "quote": "Allah kelak akan memberikan kelapangan setelah kesempitan.",
+   "phrase": "سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍ يُسْرًا",
+   "sourceCode": 0,
+   "en": "After hardship, Allah will bring relief.",
+   "moods": [
+    0,
+    5
+   ]
+  }
+ ],
+ "legacy": [
+  {
+   "id": "79:22",
+   "name": "An-Nazi'at",
+   "arabic": "ثُمَّ أَدْبَرَ يَسْعَىٰ",
+   "text": "Kemudian dia berpaling seraya berusaha menantang (Musa)."
+  },
+  {
+   "id": "37:115",
+   "name": "As-Saffat",
+   "arabic": "وَنَجَّيْنَٰهُمَا وَقَوْمَهُمَا مِنَ ٱلْكَرْبِ ٱلْعَظِيمِ",
+   "text": "Dan Kami selamatkan keduanya dan kaumnya dari bencana yang besar."
+  },
+  {
+   "id": "56:74",
+   "name": "Al-Waqi'ah",
+   "arabic": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+   "text": "Maka bertasbihlah dengan (menyebut) nama Tuhanmu Yang Mahabesar."
+  },
+  {
+   "id": "37:74",
+   "name": "As-Saffat",
+   "arabic": "إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ",
+   "text": "kecuali hamba-hamba Allah yang disucikan (dari dosa)."
+  },
+  {
+   "id": "78:11",
+   "name": "An-Naba",
+   "arabic": "وَجَعَلْنَا ٱلنَّهَارَ مَعَاشًا",
+   "text": "dan Kami menjadikan siang untuk mencari penghidupan,"
+  },
+  {
+   "id": "37:178",
+   "name": "As-Saffat",
+   "arabic": "وَتَوَلَّ عَنْهُمْ حَتَّىٰ حِينٍ",
+   "text": "Dan berpalinglah engkau dari mereka sampai waktu tertentu."
+  },
+  {
+   "id": "56:28",
+   "name": "Al-Waqi'ah",
+   "arabic": "فِى سِدْرٍ مَّخْضُودٍ",
+   "text": "(Mereka) berada di antara pohon bidara yang tidak berduri,"
+  },
+  {
+   "id": "75:30",
+   "name": "Al-Qiyamah",
+   "arabic": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ",
+   "text": "kepada Tuhanmu lah pada hari itu kamu dihalau."
+  },
+  {
+   "id": "23:42",
+   "name": "Al-Mu'minun",
+   "arabic": "ثُمَّ أَنشَأْنَا مِنۢ بَعْدِهِمْ قُرُونًا ءَاخَرِينَ",
+   "text": "Kemudian setelah mereka Kami ciptakan umat-umat yang lain."
+  },
+  {
+   "id": "37:23",
+   "name": "As-Saffat",
+   "arabic": "مِن دُونِ ٱللَّهِ فَٱهْدُوهُمْ إِلَىٰ صِرَٰطِ ٱلْجَحِيمِ",
+   "text": "selain Allah, lalu tunjukkanlah kepada mereka jalan ke nereka."
+  },
+  {
+   "id": "85:16",
+   "name": "Al-Buruj",
+   "arabic": "فَعَّالٌ لِّمَا يُرِيدُ",
+   "text": "Mahakuasa berbuat apa yang Dia kehendaki."
+  },
+  {
+   "id": "52:12",
+   "name": "At-Tur",
+   "arabic": "ٱلَّذِينَ هُمْ فِى خَوْضٍ يَلْعَبُونَ",
+   "text": "Orang-orang yang bermain-main dalam kebatilan (perbuatan dosa)."
+  },
+  {
+   "id": "88:10",
+   "name": "Al-Gasyiyah",
+   "arabic": "فِى جَنَّةٍ عَالِيَةٍ",
+   "text": "(mereka) dalam surga yang tinggi,"
+  },
+  {
+   "id": "26:46",
+   "name": "Asy-Syu'ara",
+   "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سَٰجِدِينَ",
+   "text": "Maka menyungkurlah para penyihir itu, bersujud."
+  },
+  {
+   "id": "91:15",
+   "name": "Asy-Syams",
+   "arabic": "وَلَا يَخَافُ عُقْبَٰهَا",
+   "text": "Dan Dia tidak takut terhadap akibatnya."
+  },
+  {
+   "id": "92:1",
+   "name": "Al-Lail",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلَّيْلِ إِذَا يَغْشَىٰ",
+   "text": "Demi malam apabila menutupi (cahaya siang)."
+  },
+  {
+   "id": "78:31",
+   "name": "An-Naba",
+   "arabic": "إِنَّ لِلْمُتَّقِينَ مَفَازًا",
+   "text": "Sungguh, orang-orang yang bertakwa mendapat kemenangan,"
+  },
+  {
+   "id": "77:6",
+   "name": "Al-Mursalat",
+   "arabic": "عُذْرًا أَوْ نُذْرًا",
+   "text": "untuk menolak alasan-alasan atau memberi peringatan."
+  },
+  {
+   "id": "53:42",
+   "name": "An-Najm",
+   "arabic": "وَأَنَّ إِلَىٰ رَبِّكَ ٱلْمُنتَهَىٰ",
+   "text": "dan sesungguhnya kepada Tuhanmulah kesudahannya (segala sesuatu),"
+  },
+  {
+   "id": "74:17",
+   "name": "Al-Muddassir",
+   "arabic": "سَأُرْهِقُهُۥ صَعُودًا",
+   "text": "Aku akan membebaninya dengan pendakian yang meletihkan."
+  },
+  {
+   "id": "53:25",
+   "name": "An-Najm",
+   "arabic": "فَلِلَّهِ ٱلْـَٔاخِرَةُ وَٱلْأُولَىٰ",
+   "text": "(Tidak!) Maka milik Allah lah kehidupan akhirat dan kehidupan dunia."
+  },
+  {
+   "id": "19:92",
+   "name": "Maryam",
+   "arabic": "وَمَا يَنۢبَغِى لِلرَّحْمَٰنِ أَن يَتَّخِذَ وَلَدًا",
+   "text": "Dan tidak mungkin bagi (Allah) Yang Maha Pengasih mempunyai anak."
+  },
+  {
+   "id": "74:2",
+   "name": "Al-Muddassir",
+   "arabic": "قُمْ فَأَنذِرْ",
+   "text": "Bangunlah, lalu berilah peringatan!"
+  },
+  {
+   "id": "55:50",
+   "name": "Ar-Rahman",
+   "arabic": "فِيهِمَا عَيْنَانِ تَجْرِيَانِ",
+   "text": "Di dalam kedua surga itu ada dua buah mata air yang memancar."
+  },
+  {
+   "id": "69:35",
+   "name": "Al-Haqqah",
+   "arabic": "فَلَيْسَ لَهُ ٱلْيَوْمَ هَٰهُنَا حَمِيمٌ",
+   "text": "Maka pada hari ini di sini tidak ada seorang teman pun baginya."
+  },
+  {
+   "id": "56:81",
+   "name": "Al-Waqi'ah",
+   "arabic": "أَفَبِهَٰذَا ٱلْحَدِيثِ أَنتُم مُّدْهِنُونَ",
+   "text": "Apakah kamu menganggap remeh berita ini (Al-Qur`an)?"
+  },
+  {
+   "id": "103:2",
+   "name": "Al-Asr",
+   "arabic": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ",
+   "text": "Sungguh, manusia berada dalam kerugian,"
+  },
+  {
+   "id": "51:18",
+   "name": "Az-Zariyat",
+   "arabic": "وَبِٱلْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ",
+   "text": "dan pada akhir malam mereka memohon ampunan (kepada Allah)."
+  },
+  {
+   "id": "89:4",
+   "name": "Al-Fajr",
+   "arabic": "وَٱلَّيْلِ إِذَا يَسْرِ",
+   "text": "demi malam apabila berlalu."
+  },
+  {
+   "id": "96:12",
+   "name": "Al-Alaq",
+   "arabic": "أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ",
+   "text": "atau dia menyuruh bertakwa (kepada Allah)?"
+  },
+  {
+   "id": "52:10",
+   "name": "At-Tur",
+   "arabic": "وَتَسِيرُ ٱلْجِبَالُ سَيْرًا",
+   "text": "dan gunung berjalan (berpindah-pindah)."
+  },
+  {
+   "id": "79:31",
+   "name": "An-Nazi'at",
+   "arabic": "أَخْرَجَ مِنْهَا مَآءَهَا وَمَرْعَىٰهَا",
+   "text": "Darinya Dia pancarkan mata air, dan (ditumbuhkan) tumbuh-tumbuhannya."
+  },
+  {
+   "id": "54:55",
+   "name": "Al-Qamar",
+   "arabic": "فِى مَقْعَدِ صِدْقٍ عِندَ مَلِيكٍ مُّقْتَدِرٍۭ",
+   "text": "di tempat yang disenangi di sisi Tuhan Yang Mahakuasa."
+  },
+  {
+   "id": "74:33",
+   "name": "Al-Muddassir",
+   "arabic": "وَٱلَّيْلِ إِذْ أَدْبَرَ",
+   "text": "dan demi malam ketika telah berlalu,"
+  },
+  {
+   "id": "90:14",
+   "name": "Al-Balad",
+   "arabic": "أَوْ إِطْعَٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ",
+   "text": "atau memberi makan pada hari terjadi kelaparan,"
+  },
+  {
+   "id": "69:51",
+   "name": "Al-Haqqah",
+   "arabic": "وَإِنَّهُۥ لَحَقُّ ٱلْيَقِينِ",
+   "text": "Dan sungguh, Al-Qur`an itu kebenaran yang meyakinkan."
+  },
+  {
+   "id": "106:3",
+   "name": "Quraisy",
+   "arabic": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
+   "text": "Maka hendaklah mereka menyembah Tuhan (pemilik) rumah ini (Ka'bah),"
+  },
+  {
+   "id": "37:13",
+   "name": "As-Saffat",
+   "arabic": "وَإِذَا ذُكِّرُوا۟ لَا يَذْكُرُونَ",
+   "text": "Dan apabila mereka diberi peringatan, mereka tidak mengindahkannya."
+  },
+  {
+   "id": "76:17",
+   "name": "Al-Insan",
+   "arabic": "وَيُسْقَوْنَ فِيهَا كَأْسًا كَانَ مِزَاجُهَا زَنجَبِيلًا",
+   "text": "Dan di sana mereka diberi segelas minuman bercampur jahe."
+  },
+  {
+   "id": "80:36",
+   "name": "Abasa",
+   "arabic": "وَصَٰحِبَتِهِۦ وَبَنِيهِ",
+   "text": "dan dari istri dan anak-anaknya."
+  },
+  {
+   "id": "92:2",
+   "name": "Al-Lail",
+   "arabic": "وَٱلنَّهَارِ إِذَا تَجَلَّىٰ",
+   "text": "Demi siang bila terang benderang."
+  },
+  {
+   "id": "50:40",
+   "name": "Qaf",
+   "arabic": "وَمِنَ ٱلَّيْلِ فَسَبِّحْهُ وَأَدْبَٰرَ ٱلسُّجُودِ",
+   "text": "Dan bertasbihlah kepada-Nya pada malam hari dan setiap selesai salat."
+  },
+  {
+   "id": "86:4",
+   "name": "At-Tariq",
+   "arabic": "إِن كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ",
+   "text": "setiap orang pasti ada penjaganya."
+  },
+  {
+   "id": "93:1",
+   "name": "Ad-Duha",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلضُّحَىٰ",
+   "text": "Demi waktu duha (ketika matahari naik sepenggalan)."
+  },
+  {
+   "id": "87:10",
+   "name": "Al-A'la",
+   "arabic": "سَيَذَّكَّرُ مَن يَخْشَىٰ",
+   "text": "orang yang takut (kepada Allah) akan mendapat pelajaran,"
+  },
+  {
+   "id": "75:5",
+   "name": "Al-Qiyamah",
+   "arabic": "بَلْ يُرِيدُ ٱلْإِنسَٰنُ لِيَفْجُرَ أَمَامَهُۥ",
+   "text": "Tetapi manusia hendak membuat maksiat terus menerus."
+  },
+  {
+   "id": "56:23",
+   "name": "Al-Waqi'ah",
+   "arabic": "كَأَمْثَٰلِ ٱللُّؤْلُؤِ ٱلْمَكْنُونِ",
+   "text": "laksana mutiara yang tersimpan baik."
+  },
+  {
+   "id": "55:1",
+   "name": "Ar-Rahman",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱلرَّحْمَٰنُ",
+   "text": "(Allah) Yang Maha Pengasih,"
+  },
+  {
+   "id": "91:8",
+   "name": "Asy-Syams",
+   "arabic": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا",
+   "text": "Maka Dia mengilhamkan kepadanya (jalan) kejahatan dan ketakwaannya."
+  },
+  {
+   "id": "68:2",
+   "name": "Al-Qalam",
+   "arabic": "مَآ أَنتَ بِنِعْمَةِ رَبِّكَ بِمَجْنُونٍ",
+   "text": "dengan karunia Tuhanmu engkau (Muhammad) bukanlah orang gila."
+  },
+  {
+   "id": "26:195",
+   "name": "Asy-Syu'ara",
+   "arabic": "بِلِسَانٍ عَرَبِىٍّ مُّبِينٍ",
+   "text": "dengan bahasa Arab yang jelas."
+  },
+  {
+   "id": "55:68",
+   "name": "Ar-Rahman",
+   "arabic": "فِيهِمَا فَٰكِهَةٌ وَنَخْلٌ وَرُمَّانٌ",
+   "text": "Di dalam kedua surga itu ada buah-buahan, kurma dan delima."
+  },
+  {
+   "id": "92:3",
+   "name": "Al-Lail",
+   "arabic": "وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+   "text": "Demi penciptaan laki-laki dan perempuan."
+  },
+  {
+   "id": "84:5",
+   "name": "Al-Insyiqaq",
+   "arabic": "وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ",
+   "text": "dan patuh kepada Tuhannya, dan sudah semestinya patuh."
+  },
+  {
+   "id": "55:6",
+   "name": "Ar-Rahman",
+   "arabic": "وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ",
+   "text": "Bintang dan pepohonan, keduanya tunduk (kepada-Nya)."
+  },
+  {
+   "id": "101:2",
+   "name": "Al-Qari'ah",
+   "arabic": "مَا ٱلْقَارِعَةُ",
+   "text": "Apakah hari Kiamat itu?"
+  },
+  {
+   "id": "75:18",
+   "name": "Al-Qiyamah",
+   "arabic": "فَإِذَا قَرَأْنَٰهُ فَٱتَّبِعْ قُرْءَانَهُۥ",
+   "text": "Apabila Kami telah selesai membacakannya maka ikutilah bacaannya itu."
+  },
+  {
+   "id": "55:78",
+   "name": "Ar-Rahman",
+   "arabic": "تَبَٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَٰلِ وَٱلْإِكْرَامِ",
+   "text": "Mahasuci nama Tuhanmu Pemilik Keagungan dan Kemuliaan."
+  },
+  {
+   "id": "69:28",
+   "name": "Al-Haqqah",
+   "arabic": "مَآ أَغْنَىٰ عَنِّى مَالِيَهْ",
+   "text": "Hartaku sama sekali tidak berguna bagiku."
+  },
+  {
+   "id": "23:11",
+   "name": "Al-Mu'minun",
+   "arabic": "ٱلَّذِينَ يَرِثُونَ ٱلْفِرْدَوْسَ هُمْ فِيهَا خَٰلِدُونَ",
+   "text": "(yakni) yang akan mewarisi (surga) Firdaus. Mereka kekal di dalamnya."
+  },
+  {
+   "id": "10:63",
+   "name": "Yunus",
+   "arabic": "ٱلَّذِينَ ءَامَنُوا۟ وَكَانُوا۟ يَتَّقُونَ",
+   "text": "(Yaitu) orang-orang yang beriman dan senantiasa bertakwa."
+  },
+  {
+   "id": "68:52",
+   "name": "Al-Qalam",
+   "arabic": "وَمَا هُوَ إِلَّا ذِكْرٌ لِّلْعَٰلَمِينَ",
+   "text": "Padahal Al-Qur`an itu tidak lain adalah peringatan bagi seluruh alam."
+  },
+  {
+   "id": "37:58",
+   "name": "As-Saffat",
+   "arabic": "أَفَمَا نَحْنُ بِمَيِّتِينَ",
+   "text": "Maka apakah kita tidak akan mati?"
+  },
+  {
+   "id": "20:26",
+   "name": "Taha",
+   "arabic": "وَيَسِّرْ لِىٓ أَمْرِى",
+   "text": "dan mudahkanlah untukku urusanku,"
+  },
+  {
+   "id": "91:1",
+   "name": "Asy-Syams",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلشَّمْسِ وَضُحَىٰهَا",
+   "text": "Demi matahari dan sinarnya pada pagi hari."
+  },
+  {
+   "id": "37:155",
+   "name": "As-Saffat",
+   "arabic": "أَفَلَا تَذَكَّرُونَ",
+   "text": "Maka mengapa kamu tidak memikirkan?"
+  },
+  {
+   "id": "91:10",
+   "name": "Asy-Syams",
+   "arabic": "وَقَدْ خَابَ مَن دَسَّىٰهَا",
+   "text": "Dan sungguh rugi orang yang mengotorinya."
+  },
+  {
+   "id": "44:28",
+   "name": "Ad-Dukhan",
+   "arabic": "كَذَٰلِكَ وَأَوْرَثْنَٰهَا قَوْمًا ءَاخَرِينَ",
+   "text": "Demikianlah, dan Kami wariskan (semua) itu kepada kaum yang lain."
+  },
+  {
+   "id": "86:16",
+   "name": "At-Tariq",
+   "arabic": "وَأَكِيدُ كَيْدًا",
+   "text": "dan Aku pun membuat rencana (tipu daya) yang jitu."
+  },
+  {
+   "id": "56:11",
+   "name": "Al-Waqi'ah",
+   "arabic": "أُو۟لَٰٓئِكَ ٱلْمُقَرَّبُونَ",
+   "text": "mereka itulah orang yang dekat (kepada Allah),"
+  },
+  {
+   "id": "27:2",
+   "name": "An-Naml",
+   "arabic": "هُدًى وَبُشْرَىٰ لِلْمُؤْمِنِينَ",
+   "text": "petunjuk dan berita gembira bagi orang-orang yang beriman,"
+  },
+  {
+   "id": "81:18",
+   "name": "At-Takwir",
+   "arabic": "وَٱلصُّبْحِ إِذَا تَنَفَّسَ",
+   "text": "dan demi subuh apabila telah menyinsing,"
+  },
+  {
+   "id": "77:7",
+   "name": "Al-Mursalat",
+   "arabic": "إِنَّمَا تُوعَدُونَ لَوَٰقِعٌ",
+   "text": "Sungguh, apa yang dijanjikan kepadamu pasti terjadi."
+  },
+  {
+   "id": "38:1",
+   "name": "Sad",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ صٓ وَٱلْقُرْءَانِ ذِى ٱلذِّكْرِ",
+   "text": "Ṣād, demi Al-Qur`an yang mengandung peringatan."
+  },
+  {
+   "id": "87:17",
+   "name": "Al-A'la",
+   "arabic": "وَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ",
+   "text": "padahal kehidupan akhirat itu lebih baik dan lebih kekal."
+  },
+  {
+   "id": "56:79",
+   "name": "Al-Waqi'ah",
+   "arabic": "لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ",
+   "text": "tidak ada yang menyentuhnya selain hamba-hamba yang disucikan."
+  },
+  {
+   "id": "19:57",
+   "name": "Maryam",
+   "arabic": "وَرَفَعْنَٰهُ مَكَانًا عَلِيًّا",
+   "text": "dan Kami telah mengangkatnya ke martabat yang tinggi."
+  },
+  {
+   "id": "37:172",
+   "name": "As-Saffat",
+   "arabic": "إِنَّهُمْ لَهُمُ ٱلْمَنصُورُونَ",
+   "text": "(yaitu) mereka itu pasti akan mendapat pertolongan."
+  },
+  {
+   "id": "55:7",
+   "name": "Ar-Rahman",
+   "arabic": "وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلْمِيزَانَ",
+   "text": "Dan langit telah ditinggikan-Nya dan Dia ciptakan keseimbangan,"
+  },
+  {
+   "id": "82:15",
+   "name": "Al-Infitar",
+   "arabic": "يَصْلَوْنَهَا يَوْمَ ٱلدِّينِ",
+   "text": "Mereka masuk ke dalamnya pada hari pembalasan."
+  },
+  {
+   "id": "20:41",
+   "name": "Taha",
+   "arabic": "وَٱصْطَنَعْتُكَ لِنَفْسِى",
+   "text": "dan Aku telah memilihmu (menjadi rasul) untuk diri-Ku."
+  },
+  {
+   "id": "90:3",
+   "name": "Al-Balad",
+   "arabic": "وَوَالِدٍ وَمَا وَلَدَ",
+   "text": "Dan demi (pertalian) bapak dan anaknya."
+  },
+  {
+   "id": "44:59",
+   "name": "Ad-Dukhan",
+   "arabic": "فَٱرْتَقِبْ إِنَّهُم مُّرْتَقِبُونَ",
+   "text": "Maka tunggulah; sungguh, mereka itu (juga sedang) menunggu."
+  },
+  {
+   "id": "96:7",
+   "name": "Al-Alaq",
+   "arabic": "أَن رَّءَاهُ ٱسْتَغْنَىٰٓ",
+   "text": "apabila melihat dirinya serba cukup."
+  },
+  {
+   "id": "55:2",
+   "name": "Ar-Rahman",
+   "arabic": "عَلَّمَ ٱلْقُرْءَانَ",
+   "text": "Yang telah mengajarkan Al-Qur`an."
+  },
+  {
+   "id": "77:14",
+   "name": "Al-Mursalat",
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ",
+   "text": "Dan tahukah kamu apakah hari keputusan itu?"
+  },
+  {
+   "id": "37:118",
+   "name": "As-Saffat",
+   "arabic": "وَهَدَيْنَٰهُمَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+   "text": "Dan Kami tunjukkan keduanya jalan yang lurus."
+  },
+  {
+   "id": "53:55",
+   "name": "An-Najm",
+   "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكَ تَتَمَارَىٰ",
+   "text": "Maka terhadap nikmat Tuhanmu yang manakah yang masih kamu ragukan?"
+  },
+  {
+   "id": "56:12",
+   "name": "Al-Waqi'ah",
+   "arabic": "فِى جَنَّٰتِ ٱلنَّعِيمِ",
+   "text": "Berada dalam surga kenikmatan,"
+  },
+  {
+   "id": "54:41",
+   "name": "Al-Qamar",
+   "arabic": "وَلَقَدْ جَآءَ ءَالَ فِرْعَوْنَ ٱلنُّذُرُ",
+   "text": "Dan sungguh, peringatan telah datang kepada keluarga Fir'aun."
+  },
+  {
+   "id": "81:22",
+   "name": "At-Takwir",
+   "arabic": "وَمَا صَاحِبُكُم بِمَجْنُونٍ",
+   "text": "Dan temanmu (Muhammad) itu bukanlah orang gila."
+  },
+  {
+   "id": "26:9",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+   "text": "Dan sungguh, Tuhanmu Dialah Yang Mahaperkasa, Maha Penyayang."
+  },
+  {
+   "id": "89:28",
+   "name": "Al-Fajr",
+   "arabic": "ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً",
+   "text": "Kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya."
+  },
+  {
+   "id": "16:109",
+   "name": "An-Nahl",
+   "arabic": "لَا جَرَمَ أَنَّهُمْ فِى ٱلْـَٔاخِرَةِ هُمُ ٱلْخَٰسِرُونَ",
+   "text": "Pastilah mereka termasuk orang yang rugi di akhirat nanti."
+  },
+  {
+   "id": "50:20",
+   "name": "Qaf",
+   "arabic": "وَنُفِخَ فِى ٱلصُّورِ ذَٰلِكَ يَوْمُ ٱلْوَعِيدِ",
+   "text": "Dan ditiuplah sangkakala. Itulah hari yang diancamkan."
+  },
+  {
+   "id": "75:11",
+   "name": "Al-Qiyamah",
+   "arabic": "كَلَّا لَا وَزَرَ",
+   "text": "Tidak! Tidak ada tempat berlindung!"
+  },
+  {
+   "id": "38:50",
+   "name": "Sad",
+   "arabic": "جَنَّٰتِ عَدْنٍ مُّفَتَّحَةً لَّهُمُ ٱلْأَبْوَٰبُ",
+   "text": "(yaitu) surga 'Adn yang pintu-pintunya terbuka bagi mereka."
+  },
+  {
+   "id": "69:39",
+   "name": "Al-Haqqah",
+   "arabic": "وَمَا لَا تُبْصِرُونَ",
+   "text": "dan demi apa yang tidak kamu lihat."
+  },
+  {
+   "id": "90:1",
+   "name": "Al-Balad",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+   "text": "Aku bersumpah dengan negeri ini (Mekkah)."
+  },
+  {
+   "id": "74:54",
+   "name": "Al-Muddassir",
+   "arabic": "كَلَّآ إِنَّهُۥ تَذْكِرَةٌ",
+   "text": "Tidak! Sesungguhnya (Al-Qur`an) itu benar-benar suatu peringatan."
+  },
+  {
+   "id": "70:3",
+   "name": "Al-Ma'arij",
+   "arabic": "مِّنَ ٱللَّهِ ذِى ٱلْمَعَارِجِ",
+   "text": "(Azab) dari Allah, yang memiliki tempat-tempat naik."
+  },
+  {
+   "id": "18:85",
+   "name": "Al-Kahf",
+   "arabic": "فَأَتْبَعَ سَبَبًا",
+   "text": "maka dia pun menempuh suatu jalan."
+  },
+  {
+   "id": "79:13",
+   "name": "An-Nazi'at",
+   "arabic": "فَإِنَّمَا هِىَ زَجْرَةٌ وَٰحِدَةٌ",
+   "text": "Maka pengembalian itu hanyalah dengan sekali tiupan saja."
+  },
+  {
+   "id": "15:93",
+   "name": "Al-Hijr",
+   "arabic": "عَمَّا كَانُوا۟ يَعْمَلُونَ",
+   "text": "tentang apa yang telah mereka kerjakan dahulu."
+  },
+  {
+   "id": "51:9",
+   "name": "Az-Zariyat",
+   "arabic": "يُؤْفَكُ عَنْهُ مَنْ أُفِكَ",
+   "text": "Dipalingkan darinya (Al-Qur`an dan Rasul) orang yang dipalingkan."
+  },
+  {
+   "id": "80:26",
+   "name": "Abasa",
+   "arabic": "ثُمَّ شَقَقْنَا ٱلْأَرْضَ شَقًّا",
+   "text": "kemudian Kami belah bumi dengan sebaik-baiknya,"
+  },
+  {
+   "id": "78:1",
+   "name": "An-Naba",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ عَمَّ يَتَسَآءَلُونَ",
+   "text": "Tentang apakah mereka saling bertanya-tanya?"
+  },
+  {
+   "id": "15:99",
+   "name": "Al-Hijr",
+   "arabic": "وَٱعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ ٱلْيَقِينُ",
+   "text": "dan sembahlah Tuhanmu sampai yakin (ajal) datang kepadamu."
+  },
+  {
+   "id": "79:1",
+   "name": "An-Nazi'at",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلنَّٰزِعَٰتِ غَرْقًا",
+   "text": "Demi (malaikat) yang mencabut (nyawa) dengan keras."
+  },
+  {
+   "id": "90:13",
+   "name": "Al-Balad",
+   "arabic": "فَكُّ رَقَبَةٍ",
+   "text": "(Yaitu) membebaskan budak (hamba sahaya),"
+  },
+  {
+   "id": "56:14",
+   "name": "Al-Waqi'ah",
+   "arabic": "وَقَلِيلٌ مِّنَ ٱلْـَٔاخِرِينَ",
+   "text": "dan segolongan kecil dari orang-orang yang kemudian."
+  },
+  {
+   "id": "70:7",
+   "name": "Al-Ma'arij",
+   "arabic": "وَنَرَىٰهُ قَرِيبًا",
+   "text": "Sedang Kami memandangnya dekat (pasti terjadi)."
+  },
+  {
+   "id": "90:4",
+   "name": "Al-Balad",
+   "arabic": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ",
+   "text": "Sungguh, Kami telah menciptakan manusia berada dalam susah payah."
+  },
+  {
+   "id": "96:2",
+   "name": "Al-Alaq",
+   "arabic": "خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ",
+   "text": "Dia telah menciptakan manusia dari segumpal darah."
+  },
+  {
+   "id": "26:114",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَمَآ أَنَا۠ بِطَارِدِ ٱلْمُؤْمِنِينَ",
+   "text": "Dan aku tidak akan mengusir orang-orang yang beriman."
+  },
+  {
+   "id": "92:4",
+   "name": "Al-Lail",
+   "arabic": "إِنَّ سَعْيَكُمْ لَشَتَّىٰ",
+   "text": "Sungguh, usahamu memang beraneka macam."
+  },
+  {
+   "id": "55:5",
+   "name": "Ar-Rahman",
+   "arabic": "ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ",
+   "text": "Matahari dan bulan beredar menurut perhitungan,"
+  },
+  {
+   "id": "29:59",
+   "name": "Al-Ankabut",
+   "arabic": "ٱلَّذِينَ صَبَرُوا۟ وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+   "text": "(yaitu) orang-orang yang sabar dan bertawakal kepada Tuhannya."
+  },
+  {
+   "id": "73:18",
+   "name": "Al-Muzzammil",
+   "arabic": "ٱلسَّمَآءُ مُنفَطِرٌۢ بِهِۦ كَانَ وَعْدُهُۥ مَفْعُولًا",
+   "text": "Langit terbelah pada hari itu. Janji Allah pasti terlaksana."
+  },
+  {
+   "id": "37:77",
+   "name": "As-Saffat",
+   "arabic": "وَجَعَلْنَا ذُرِّيَّتَهُۥ هُمُ ٱلْبَاقِينَ",
+   "text": "Dan Kami jadikan anak cucunya orang-orang yang melanjutkan keturunan."
+  },
+  {
+   "id": "70:23",
+   "name": "Al-Ma'arij",
+   "arabic": "ٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ دَآئِمُونَ",
+   "text": "mereka yang tetap setia melaksanakan salatnya,"
+  },
+  {
+   "id": "20:9",
+   "name": "Taha",
+   "arabic": "وَهَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+   "text": "Dan apakah telah sampai kepadamu kisah Musa?"
+  },
+  {
+   "id": "55:15",
+   "name": "Ar-Rahman",
+   "arabic": "وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍ مِّن نَّارٍ",
+   "text": "Dan Dia menciptakan jin dari nyala api tanpa asap."
+  },
+  {
+   "id": "37:156",
+   "name": "As-Saffat",
+   "arabic": "أَمْ لَكُمْ سُلْطَٰنٌ مُّبِينٌ",
+   "text": "Ataukah kamu mempunyai bukti yang jelas?"
+  },
+  {
+   "id": "95:8",
+   "name": "At-Tin",
+   "arabic": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+   "text": "Bukankah Allah Hakim yang paling adil?"
+  },
+  {
+   "id": "91:7",
+   "name": "Asy-Syams",
+   "arabic": "وَنَفْسٍ وَمَا سَوَّىٰهَا",
+   "text": "Demi jiwa serta penyempurnaan (ciptaan)nya."
+  },
+  {
+   "id": "74:55",
+   "name": "Al-Muddassir",
+   "arabic": "فَمَن شَآءَ ذَكَرَهُۥ",
+   "text": "Maka barangsiapa menghendaki, tentu dia mengambil pelajaran darinya."
+  },
+  {
+   "id": "44:51",
+   "name": "Ad-Dukhan",
+   "arabic": "إِنَّ ٱلْمُتَّقِينَ فِى مَقَامٍ أَمِينٍ",
+   "text": "Sungguh, orang-orang yang bertakwa berada dalam tempat yang aman,"
+  },
+  {
+   "id": "37:60",
+   "name": "As-Saffat",
+   "arabic": "إِنَّ هَٰذَا لَهُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+   "text": "Sungguh, ini benar-benar kemenangan yang agung."
+  },
+  {
+   "id": "46:2",
+   "name": "Al-Ahqaf",
+   "arabic": "تَنزِيلُ ٱلْكِتَٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+   "text": "Kitab ini diturunkan dari Allah Yang Mahaperkasa, Mahabijaksana."
+  },
+  {
+   "id": "75:19",
+   "name": "Al-Qiyamah",
+   "arabic": "ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُۥ",
+   "text": "Kemudian sesungguhnya Kami yang akan menjelaskannya."
+  },
+  {
+   "id": "26:212",
+   "name": "Asy-Syu'ara",
+   "arabic": "إِنَّهُمْ عَنِ ٱلسَّمْعِ لَمَعْزُولُونَ",
+   "text": "Sesungguhnya untuk mendengarkannya pun mereka dijauhkan."
+  },
+  {
+   "id": "107:3",
+   "name": "Al-Ma'un",
+   "arabic": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+   "text": "dan tidak mengajak memberi makan orang miskin."
+  },
+  {
+   "id": "71:19",
+   "name": "Nuh",
+   "arabic": "وَٱللَّهُ جَعَلَ لَكُمُ ٱلْأَرْضَ بِسَاطًا",
+   "text": "Dan Allah menjadikan bumi untukmu sebagai hamparan,"
+  },
+  {
+   "id": "37:26",
+   "name": "As-Saffat",
+   "arabic": "بَلْ هُمُ ٱلْيَوْمَ مُسْتَسْلِمُونَ",
+   "text": "Bahkan mereka pada hari itu menyerah (kepada keputusan Allah)."
+  },
+  {
+   "id": "79:32",
+   "name": "An-Nazi'at",
+   "arabic": "وَٱلْجِبَالَ أَرْسَىٰهَا",
+   "text": "Dan gunung-gunung Dia pancangkan dengan kokoh."
+  },
+  {
+   "id": "53:61",
+   "name": "An-Najm",
+   "arabic": "وَأَنتُمْ سَٰمِدُونَ",
+   "text": "sedang kamu lengah (darinya)."
+  },
+  {
+   "id": "79:14",
+   "name": "An-Nazi'at",
+   "arabic": "فَإِذَا هُم بِٱلسَّاهِرَةِ",
+   "text": "Maka seketika itu mereka hidup kembali di bumi (yang baru)."
+  },
+  {
+   "id": "37:44",
+   "name": "As-Saffat",
+   "arabic": "عَلَىٰ سُرُرٍ مُّتَقَٰبِلِينَ",
+   "text": "(mereka duduk) berhadap-hadapan di atas dipan-dipan."
+  },
+  {
+   "id": "85:15",
+   "name": "Al-Buruj",
+   "arabic": "ذُو ٱلْعَرْشِ ٱلْمَجِيدُ",
+   "text": "Yang memiliki Arasy, lagi Mahamulia,"
+  },
+  {
+   "id": "55:72",
+   "name": "Ar-Rahman",
+   "arabic": "حُورٌ مَّقْصُورَٰتٌ فِى ٱلْخِيَامِ",
+   "text": "Bidadari-bidadari yang dipelihara di dalam kemah-kemah."
+  },
+  {
+   "id": "90:16",
+   "name": "Al-Balad",
+   "arabic": "أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ",
+   "text": "atau orang miskin yang sangat fakir."
+  },
+  {
+   "id": "53:59",
+   "name": "An-Najm",
+   "arabic": "أَفَمِنْ هَٰذَا ٱلْحَدِيثِ تَعْجَبُونَ",
+   "text": "Maka apakah kamu merasa heran terhadap pemberitaan ini?"
+  },
+  {
+   "id": "37:114",
+   "name": "As-Saffat",
+   "arabic": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَٰرُونَ",
+   "text": "Dan sungguh, Kami telah melimpahkan nikmat kepada Musa dan Harun."
+  },
+  {
+   "id": "76:25",
+   "name": "Al-Insan",
+   "arabic": "وَٱذْكُرِ ٱسْمَ رَبِّكَ بُكْرَةً وَأَصِيلًا",
+   "text": "Dan sebutlah nama Tuhanmu pada (waktu) pagi dan petang."
+  },
+  {
+   "id": "94:1",
+   "name": "Al-Insyirah",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+   "text": "Bukankah kami telah melapangkan dadamu (Muhammad)?"
+  },
+  {
+   "id": "79:9",
+   "name": "An-Nazi'at",
+   "arabic": "أَبْصَٰرُهَا خَٰشِعَةٌ",
+   "text": "pandangannya tunduk."
+  },
+  {
+   "id": "96:5",
+   "name": "Al-Alaq",
+   "arabic": "عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ",
+   "text": "Dia mengajarkan manusia apa yang tidak diketahuinya."
+  },
+  {
+   "id": "56:68",
+   "name": "Al-Waqi'ah",
+   "arabic": "أَفَرَءَيْتُمُ ٱلْمَآءَ ٱلَّذِى تَشْرَبُونَ",
+   "text": "Pernahkah kamu memperhatikan air yang kamu minum?"
+  },
+  {
+   "id": "79:44",
+   "name": "An-Nazi'at",
+   "arabic": "إِلَىٰ رَبِّكَ مُنتَهَىٰهَآ",
+   "text": "Kepada Tuhanmulah (dikembalikan) kesudahannya (ketentuan waktunya)."
+  },
+  {
+   "id": "78:6",
+   "name": "An-Naba",
+   "arabic": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَٰدًا",
+   "text": "Bukankah Kami telah menjadikan bumi sebagai hamparan,"
+  },
+  {
+   "id": "88:18",
+   "name": "Al-Gasyiyah",
+   "arabic": "وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ",
+   "text": "Dan langit, bagaimana ditinggikan?"
+  },
+  {
+   "id": "96:4",
+   "name": "Al-Alaq",
+   "arabic": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+   "text": "Yang mengajar (manusia) dengan pena."
+  },
+  {
+   "id": "51:6",
+   "name": "Az-Zariyat",
+   "arabic": "وَإِنَّ ٱلدِّينَ لَوَٰقِعٌ",
+   "text": "dan sungguh, (hari) pembalasan pasti terjadi."
+  },
+  {
+   "id": "38:53",
+   "name": "Sad",
+   "arabic": "هَٰذَا مَا تُوعَدُونَ لِيَوْمِ ٱلْحِسَابِ",
+   "text": "Inilah apa yang dijanjikan kepadamu pada hari perhitungan."
+  },
+  {
+   "id": "88:12",
+   "name": "Al-Gasyiyah",
+   "arabic": "فِيهَا عَيْنٌ جَارِيَةٌ",
+   "text": "Di sana ada mata air yang mengalir."
+  },
+  {
+   "id": "56:41",
+   "name": "Al-Waqi'ah",
+   "arabic": "وَأَصْحَٰبُ ٱلشِّمَالِ مَآ أَصْحَٰبُ ٱلشِّمَالِ",
+   "text": "Dan golongan kiri, alangkah sengsaranya golongan kiri itu."
+  },
+  {
+   "id": "35:23",
+   "name": "Fatir",
+   "arabic": "إِنْ أَنتَ إِلَّا نَذِيرٌ",
+   "text": "Engkau tidak lain hanyalah seorang pemberi peringatan."
+  },
+  {
+   "id": "56:1",
+   "name": "Al-Waqi'ah",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا وَقَعَتِ ٱلْوَاقِعَةُ",
+   "text": "Apabila terjadi hari Kiamat."
+  },
+  {
+   "id": "43:3",
+   "name": "Az-Zukhruf",
+   "arabic": "إِنَّا جَعَلْنَٰهُ قُرْءَٰنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ",
+   "text": "Kami menjadikan Al-Qur`an dalam bahasa Arab agar kamu mengerti."
+  },
+  {
+   "id": "79:43",
+   "name": "An-Nazi'at",
+   "arabic": "فِيمَ أَنتَ مِن ذِكْرَىٰهَآ",
+   "text": "Untuk apa engkau perlu menyebutkannya (waktunya)?"
+  },
+  {
+   "id": "111:2",
+   "name": "Al-Lahab",
+   "arabic": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+   "text": "Tidaklah berguna baginya hartanya dan apa yang dia usahakan."
+  },
+  {
+   "id": "88:17",
+   "name": "Al-Gasyiyah",
+   "arabic": "أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ",
+   "text": "Maka tidakkah mereka memperhatikan unta, bagaimana diciptakan?"
+  },
+  {
+   "id": "55:22",
+   "name": "Ar-Rahman",
+   "arabic": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
+   "text": "Dari keduanya keluar mutiara dan marjan."
+  },
+  {
+   "id": "68:30",
+   "name": "Al-Qalam",
+   "arabic": "فَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَلَٰوَمُونَ",
+   "text": "Lalu mereka saling berhadapan dan saling menyalahkan."
+  },
+  {
+   "id": "55:26",
+   "name": "Ar-Rahman",
+   "arabic": "كُلُّ مَنْ عَلَيْهَا فَانٍ",
+   "text": "Semua yang ada di bumi itu akan binasa,"
+  },
+  {
+   "id": "26:120",
+   "name": "Asy-Syu'ara",
+   "arabic": "ثُمَّ أَغْرَقْنَا بَعْدُ ٱلْبَاقِينَ",
+   "text": "Kemudian setelah itu Kami tenggelamkan orang-orang yang tinggal."
+  },
+  {
+   "id": "78:5",
+   "name": "An-Naba",
+   "arabic": "ثُمَّ كَلَّا سَيَعْلَمُونَ",
+   "text": "sekali lagi tidak! Kelak mereka akan mengetahui."
+  },
+  {
+   "id": "89:27",
+   "name": "Al-Fajr",
+   "arabic": "يَٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ",
+   "text": "Wahai jiwa yang tenang!"
+  },
+  {
+   "id": "35:17",
+   "name": "Fatir",
+   "arabic": "وَمَا ذَٰلِكَ عَلَى ٱللَّهِ بِعَزِيزٍ",
+   "text": "Dan yang demikian itu tidak sulit bagi Allah."
+  },
+  {
+   "id": "37:81",
+   "name": "As-Saffat",
+   "arabic": "إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+   "text": "Sungguh, dia termasuk hamba-hamba Kami yang beriman."
+  },
+  {
+   "id": "80:27",
+   "name": "Abasa",
+   "arabic": "فَأَنۢبَتْنَا فِيهَا حَبًّا",
+   "text": "lalu di sana Kami tumbuhkan biji-bijian,"
+  },
+  {
+   "id": "56:31",
+   "name": "Al-Waqi'ah",
+   "arabic": "وَمَآءٍ مَّسْكُوبٍ",
+   "text": "dan air yang mengalir terus-menerus,"
+  },
+  {
+   "id": "2:52",
+   "name": "Al-Baqarah",
+   "arabic": "ثُمَّ عَفَوْنَا عَنكُم مِّنۢ بَعْدِ ذَٰلِكَ لَعَلَّكُمْ تَشْكُرُونَ",
+   "text": "Kemudian Kami memaafkan kamu setelah itu, agar kamu bersyukur."
+  },
+  {
+   "id": "37:159",
+   "name": "As-Saffat",
+   "arabic": "سُبْحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ",
+   "text": "Mahasuci Allah dari apa yang mereka sifatkan,"
+  },
+  {
+   "id": "15:86",
+   "name": "Al-Hijr",
+   "arabic": "إِنَّ رَبَّكَ هُوَ ٱلْخَلَّٰقُ ٱلْعَلِيمُ",
+   "text": "Sungguh, Tuhanmu, Dialah Yang Maha Pencipta, Maha Mengetahui."
+  },
+  {
+   "id": "80:25",
+   "name": "Abasa",
+   "arabic": "أَنَّا صَبَبْنَا ٱلْمَآءَ صَبًّا",
+   "text": "Kamilah yang telah mencurahkan air melimpah (dari langit),"
+  },
+  {
+   "id": "56:63",
+   "name": "Al-Waqi'ah",
+   "arabic": "أَفَرَءَيْتُم مَّا تَحْرُثُونَ",
+   "text": "Pernahkah kamu perhatikan benih yang kamu tanam?"
+  },
+  {
+   "id": "28:2",
+   "name": "Al-Qasas",
+   "arabic": "تِلْكَ ءَايَٰتُ ٱلْكِتَٰبِ ٱلْمُبِينِ",
+   "text": "Ini ayat-ayat Kitab (Al-Qur`an) yang jelas (dari Allah)."
+  },
+  {
+   "id": "87:14",
+   "name": "Al-A'la",
+   "arabic": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ",
+   "text": "Sungguh beruntung orang yang menyucikan diri (dengan beriman),"
+  },
+  {
+   "id": "78:12",
+   "name": "An-Naba",
+   "arabic": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا",
+   "text": "dan Kami membangun di atas kamu tujuh (lapis langit) yang kokoh,"
+  },
+  {
+   "id": "88:16",
+   "name": "Al-Gasyiyah",
+   "arabic": "وَزَرَابِىُّ مَبْثُوثَةٌ",
+   "text": "dan permadani-permadani yang terhampar."
+  },
+  {
+   "id": "53:7",
+   "name": "An-Najm",
+   "arabic": "وَهُوَ بِٱلْأُفُقِ ٱلْأَعْلَىٰ",
+   "text": "Sedang dia berada di ufuk yang tinggi."
+  },
+  {
+   "id": "26:69",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَٱتْلُ عَلَيْهِمْ نَبَأَ إِبْرَٰهِيمَ",
+   "text": "Dan bacakanlah kepada mereka kisah Ibrahim."
+  },
+  {
+   "id": "84:20",
+   "name": "Al-Insyiqaq",
+   "arabic": "فَمَا لَهُمْ لَا يُؤْمِنُونَ",
+   "text": "Maka mengapa mereka tidak mau beriman?"
+  },
+  {
+   "id": "26:131",
+   "name": "Asy-Syu'ara",
+   "arabic": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+   "text": "Maka bertakwalah kepada Allah dan taatlah kepadaku,"
+  },
+  {
+   "id": "55:14",
+   "name": "Ar-Rahman",
+   "arabic": "خَلَقَ ٱلْإِنسَٰنَ مِن صَلْصَٰلٍ كَٱلْفَخَّارِ",
+   "text": "Dia menciptakan manusia dari tanah kering seperti tembikar."
+  },
+  {
+   "id": "43:2",
+   "name": "Az-Zukhruf",
+   "arabic": "وَٱلْكِتَٰبِ ٱلْمُبِينِ",
+   "text": "Demi Kitab (Al-Qur`an) yang jelas."
+  },
+  {
+   "id": "78:16",
+   "name": "An-Naba",
+   "arabic": "وَجَنَّٰتٍ أَلْفَافًا",
+   "text": "dan kebun-kebun yang rindang."
+  },
+  {
+   "id": "102:2",
+   "name": "At-Takasur",
+   "arabic": "حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ",
+   "text": "sampai kamu masuk ke dalam kubur."
+  },
+  {
+   "id": "112:3",
+   "name": "Al-Ikhlas",
+   "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+   "text": "(Allah) tidak beranak dan tidak pula diperanakkan."
+  },
+  {
+   "id": "85:12",
+   "name": "Al-Buruj",
+   "arabic": "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ",
+   "text": "Sungguh, azab Tuhanmu sangat keras."
+  },
+  {
+   "id": "55:4",
+   "name": "Ar-Rahman",
+   "arabic": "عَلَّمَهُ ٱلْبَيَانَ",
+   "text": "mengajarnya pandai berbicara."
+  },
+  {
+   "id": "73:5",
+   "name": "Al-Muzzammil",
+   "arabic": "إِنَّا سَنُلْقِى عَلَيْكَ قَوْلًا ثَقِيلًا",
+   "text": "Sesungguhnya Kami akan menurunkan perkataan yang berat kepadamu."
+  },
+  {
+   "id": "102:4",
+   "name": "At-Takasur",
+   "arabic": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+   "text": "Kemudian sekali-kali tidak! Kelak kamu akan mengetahui."
+  },
+  {
+   "id": "83:8",
+   "name": "Al-Mutaffifin",
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا سِجِّينٌ",
+   "text": "Dan tahukah engkau apakah Sijjīn itu?"
+  },
+  {
+   "id": "26:210",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَمَا تَنَزَّلَتْ بِهِ ٱلشَّيَٰطِينُ",
+   "text": "Dan (Al-Qur`an) itu tidaklah dibawa turun oleh setan-setan."
+  },
+  {
+   "id": "87:19",
+   "name": "Al-A'la",
+   "arabic": "صُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ",
+   "text": "(yaitu) kitab-kitab Ibrahim dan Musa."
+  },
+  {
+   "id": "79:30",
+   "name": "An-Nazi'at",
+   "arabic": "وَٱلْأَرْضَ بَعْدَ ذَٰلِكَ دَحَىٰهَآ",
+   "text": "Dan setelah itu bumi Dia hamparkan."
+  },
+  {
+   "id": "86:5",
+   "name": "At-Tariq",
+   "arabic": "فَلْيَنظُرِ ٱلْإِنسَٰنُ مِمَّ خُلِقَ",
+   "text": "Maka hendaklah manusia memperhatikan dari apa dia diciptakan."
+  },
+  {
+   "id": "68:50",
+   "name": "Al-Qalam",
+   "arabic": "فَٱجْتَبَٰهُ رَبُّهُۥ فَجَعَلَهُۥ مِنَ ٱلصَّٰلِحِينَ",
+   "text": "Lalu Tuhannya memilihnya dan menjadikannya termasuk orang yang saleh."
+  },
+  {
+   "id": "96:3",
+   "name": "Al-Alaq",
+   "arabic": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ",
+   "text": "Bacalah, dan Tuhanmulah Yang Mahamulia."
+  },
+  {
+   "id": "74:3",
+   "name": "Al-Muddassir",
+   "arabic": "وَرَبَّكَ فَكَبِّرْ",
+   "text": "Dan agungkanlah Tuhanmu,"
+  },
+  {
+   "id": "37:166",
+   "name": "As-Saffat",
+   "arabic": "وَإِنَّا لَنَحْنُ ٱلْمُسَبِّحُونَ",
+   "text": "Dan sungguh, kami benar-benar terus bertasbih (kepada Allah)."
+  },
+  {
+   "id": "56:26",
+   "name": "Al-Waqi'ah",
+   "arabic": "إِلَّا قِيلًا سَلَٰمًا سَلَٰمًا",
+   "text": "tetapi mereka mendengar ucapan salam."
+  },
+  {
+   "id": "1:3",
+   "name": "Al-Fatihah",
+   "arabic": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "text": "Yang Maha Pengasih, Maha Penyayang,"
+  },
+  {
+   "id": "89:30",
+   "name": "Al-Fajr",
+   "arabic": "وَٱدْخُلِى جَنَّتِى",
+   "text": "dan masuklah ke dalam surga-Ku."
+  },
+  {
+   "id": "50:1",
+   "name": "Qaf",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قٓ وَٱلْقُرْءَانِ ٱلْمَجِيدِ",
+   "text": "Qāf. Demi Al-Qur`an yang mulia."
+  },
+  {
+   "id": "56:40",
+   "name": "Al-Waqi'ah",
+   "arabic": "وَثُلَّةٌ مِّنَ ٱلْـَٔاخِرِينَ",
+   "text": "dan segolongan besar pula dari orang yang kemudian."
+  },
+  {
+   "id": "37:133",
+   "name": "As-Saffat",
+   "arabic": "وَإِنَّ لُوطًا لَّمِنَ ٱلْمُرْسَلِينَ",
+   "text": "Dan sungguh, Luṭ benar-benar termasuk salah seorang rasul."
+  },
+  {
+   "id": "68:23",
+   "name": "Al-Qalam",
+   "arabic": "فَٱنطَلَقُوا۟ وَهُمْ يَتَخَٰفَتُونَ",
+   "text": "Maka mereka pun berangkat sambil berbisik-bisik."
+  },
+  {
+   "id": "77:25",
+   "name": "Al-Mursalat",
+   "arabic": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا",
+   "text": "Bukankah Kami jadikan bumi untuk (tempat) berkumpul,"
+  },
+  {
+   "id": "80:10",
+   "name": "Abasa",
+   "arabic": "فَأَنتَ عَنْهُ تَلَهَّىٰ",
+   "text": "engkau (Muhammad) malah mengabaikannya."
+  },
+  {
+   "id": "69:3",
+   "name": "Al-Haqqah",
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلْحَآقَّةُ",
+   "text": "Dan tahukah kamu apakah hari Kiamat itu?"
+  },
+  {
+   "id": "74:4",
+   "name": "Al-Muddassir",
+   "arabic": "وَثِيَابَكَ فَطَهِّرْ",
+   "text": "dan bersihkanlah pakaianmu,"
+  },
+  {
+   "id": "26:65",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُۥٓ أَجْمَعِينَ",
+   "text": "Dan Kami selamatkan Musa dan orang-orang yang bersamanya."
+  },
+  {
+   "id": "37:106",
+   "name": "As-Saffat",
+   "arabic": "إِنَّ هَٰذَا لَهُوَ ٱلْبَلَٰٓؤُا۟ ٱلْمُبِينُ",
+   "text": "Sesungguhnya ini benar-benar suatu ujian yang nyata."
+  },
+  {
+   "id": "87:15",
+   "name": "Al-A'la",
+   "arabic": "وَذَكَرَ ٱسْمَ رَبِّهِۦ فَصَلَّىٰ",
+   "text": "dan mengingat nama Tuhannya, lalu dia salat."
+  },
+  {
+   "id": "75:22",
+   "name": "Al-Qiyamah",
+   "arabic": "وُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ",
+   "text": "Wajah-wajah (orang mukmin) pada hari itu berseri-seri."
+  },
+  {
+   "id": "70:34",
+   "name": "Al-Ma'arij",
+   "arabic": "وَٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ يُحَافِظُونَ",
+   "text": "dan orang-orang yang memelihara salatnya."
+  },
+  {
+   "id": "71:13",
+   "name": "Nuh",
+   "arabic": "مَّا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا",
+   "text": "Mengapa kamu tidak takut akan kebesaran Allah?"
+  },
+  {
+   "id": "56:95",
+   "name": "Al-Waqi'ah",
+   "arabic": "إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلْيَقِينِ",
+   "text": "Sungguh, inilah keyakinan yang benar."
+  },
+  {
+   "id": "85:2",
+   "name": "Al-Buruj",
+   "arabic": "وَٱلْيَوْمِ ٱلْمَوْعُودِ",
+   "text": "dan demi hari yang dijanjikan."
+  },
+  {
+   "id": "48:3",
+   "name": "Al-Fath",
+   "arabic": "وَيَنصُرَكَ ٱللَّهُ نَصْرًا عَزِيزًا",
+   "text": "dan agar Allah menolongmu dengan pertolongan yang kuat (banyak)."
+  },
+  {
+   "id": "77:13",
+   "name": "Al-Mursalat",
+   "arabic": "لِيَوْمِ ٱلْفَصْلِ",
+   "text": "Sampai hari keputusan."
+  },
+  {
+   "id": "44:27",
+   "name": "Ad-Dukhan",
+   "arabic": "وَنَعْمَةٍ كَانُوا۟ فِيهَا فَٰكِهِينَ",
+   "text": "dan kesenangan-kesenangan yang dapat mereka nikmati di sana."
+  },
+  {
+   "id": "88:24",
+   "name": "Al-Gasyiyah",
+   "arabic": "فَيُعَذِّبُهُ ٱللَّهُ ٱلْعَذَابَ ٱلْأَكْبَرَ",
+   "text": "maka Allah akan mengazabnya dengan azab yang besar."
+  },
+  {
+   "id": "93:2",
+   "name": "Ad-Duha",
+   "arabic": "وَٱلَّيْلِ إِذَا سَجَىٰ",
+   "text": "Dan demi malam apabila telah sunyi."
+  },
+  {
+   "id": "75:23",
+   "name": "Al-Qiyamah",
+   "arabic": "إِلَىٰ رَبِّهَا نَاظِرَةٌ",
+   "text": "Memandang Tuhannya."
+  },
+  {
+   "id": "38:54",
+   "name": "Sad",
+   "arabic": "إِنَّ هَٰذَا لَرِزْقُنَا مَا لَهُۥ مِن نَّفَادٍ",
+   "text": "Sungguh, inilah rezeki dari Kami yang tidak ada habis-habisnya."
+  },
+  {
+   "id": "77:42",
+   "name": "Al-Mursalat",
+   "arabic": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+   "text": "dan buah-buahan yang mereka sukai."
+  },
+  {
+   "id": "37:123",
+   "name": "As-Saffat",
+   "arabic": "وَإِنَّ إِلْيَاسَ لَمِنَ ٱلْمُرْسَلِينَ",
+   "text": "Dan sungguh, Ilyas benar-benar termasuk salah seorang rasul."
+  },
+  {
+   "id": "26:224",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَٱلشُّعَرَآءُ يَتَّبِعُهُمُ ٱلْغَاوُۥنَ",
+   "text": "Dan penyair-penyair itu diikuti oleh orang-orang yang sesat."
+  },
+  {
+   "id": "20:28",
+   "name": "Taha",
+   "arabic": "يَفْقَهُوا۟ قَوْلِى",
+   "text": "agar mereka mengerti perkataanku,"
+  },
+  {
+   "id": "36:32",
+   "name": "Yasin",
+   "arabic": "وَإِن كُلٌّ لَّمَّا جَمِيعٌ لَّدَيْنَا مُحْضَرُونَ",
+   "text": "Dan setiap (umat), semuanya akan dihadapkan kepada Kami."
+  },
+  {
+   "id": "26:66",
+   "name": "Asy-Syu'ara",
+   "arabic": "ثُمَّ أَغْرَقْنَا ٱلْـَٔاخَرِينَ",
+   "text": "Kemudian Kami tenggelamkan golongan yang lain."
+  },
+  {
+   "id": "68:38",
+   "name": "Al-Qalam",
+   "arabic": "إِنَّ لَكُمْ فِيهِ لَمَا تَخَيَّرُونَ",
+   "text": "Sesungguhnya kamu dapat memilih apa saja yang ada di dalamnya."
+  },
+  {
+   "id": "23:9",
+   "name": "Al-Mu'minun",
+   "arabic": "وَٱلَّذِينَ هُمْ عَلَىٰ صَلَوَٰتِهِمْ يُحَافِظُونَ",
+   "text": "serta orang yang memelihara salatnya."
+  },
+  {
+   "id": "11:4",
+   "name": "Hud",
+   "arabic": "إِلَى ٱللَّهِ مَرْجِعُكُمْ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+   "text": "Kepada Allahlah kamu kembali. Dia Mahakuasa atas segala sesuatu."
+  },
+  {
+   "id": "97:2",
+   "name": "Al-Qadr",
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+   "text": "Dan tahukah kamu apakah malam kemuliaan itu?"
+  },
+  {
+   "id": "26:89",
+   "name": "Asy-Syu'ara",
+   "arabic": "إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍ سَلِيمٍ",
+   "text": "kecuali orang-orang yang menghadap Allah dengan hati yang bersih,"
+  },
+  {
+   "id": "80:24",
+   "name": "Abasa",
+   "arabic": "فَلْيَنظُرِ ٱلْإِنسَٰنُ إِلَىٰ طَعَامِهِۦٓ",
+   "text": "Maka hendaklah manusia itu memperhatikan makanannya,"
+  },
+  {
+   "id": "55:58",
+   "name": "Ar-Rahman",
+   "arabic": "كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ",
+   "text": "Seakan-akan mereka itu permata yakut dan marjan."
+  },
+  {
+   "id": "85:1",
+   "name": "Al-Buruj",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ",
+   "text": "Demi langit yang mempunyai gugusan bintang,"
+  },
+  {
+   "id": "92:17",
+   "name": "Al-Lail",
+   "arabic": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+   "text": "Dan akan dijauhkan darinya (neraka) orang yang paling bertakwa,"
+  },
+  {
+   "id": "20:67",
+   "name": "Taha",
+   "arabic": "فَأَوْجَسَ فِى نَفْسِهِۦ خِيفَةً مُّوسَىٰ",
+   "text": "Maka Musa merasa takut dalam hatinya."
+  },
+  {
+   "id": "79:25",
+   "name": "An-Nazi'at",
+   "arabic": "فَأَخَذَهُ ٱللَّهُ نَكَالَ ٱلْـَٔاخِرَةِ وَٱلْأُولَىٰٓ",
+   "text": "Maka Allah menghukumnya dengan azab di akhirat dan siksaan di dunia."
+  },
+  {
+   "id": "26:207",
+   "name": "Asy-Syu'ara",
+   "arabic": "مَآ أَغْنَىٰ عَنْهُم مَّا كَانُوا۟ يُمَتَّعُونَ",
+   "text": "niscaya tidak berguna bagi mereka kenikmatan yang mereka rasakan."
+  },
+  {
+   "id": "55:64",
+   "name": "Ar-Rahman",
+   "arabic": "مُدْهَآمَّتَانِ",
+   "text": "Kedua surga itu (kelihatan) hijau tua warnanya."
+  },
+  {
+   "id": "1:1",
+   "name": "Al-Fatihah",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "text": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang."
+  },
+  {
+   "id": "91:6",
+   "name": "Asy-Syams",
+   "arabic": "وَٱلْأَرْضِ وَمَا طَحَىٰهَا",
+   "text": "Demi bumi serta penghamparannya."
+  },
+  {
+   "id": "80:18",
+   "name": "Abasa",
+   "arabic": "مِنْ أَىِّ شَىْءٍ خَلَقَهُۥ",
+   "text": "Dari apakah Dia (Allah) menciptakannya?"
+  },
+  {
+   "id": "90:11",
+   "name": "Al-Balad",
+   "arabic": "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ",
+   "text": "Tetapi dia tidak menempuh jalan yang mendaki dan sukar?"
+  },
+  {
+   "id": "78:13",
+   "name": "An-Naba",
+   "arabic": "وَجَعَلْنَا سِرَاجًا وَهَّاجًا",
+   "text": "dan Kami menjadikan pelita yang terang-benderang (matahari),"
+  },
+  {
+   "id": "87:4",
+   "name": "Al-A'la",
+   "arabic": "وَٱلَّذِىٓ أَخْرَجَ ٱلْمَرْعَىٰ",
+   "text": "dan Yang menumbuhkan rerumputan,"
+  },
+  {
+   "id": "23:59",
+   "name": "Al-Mu'minun",
+   "arabic": "وَٱلَّذِينَ هُم بِرَبِّهِمْ لَا يُشْرِكُونَ",
+   "text": "dan mereka tidak mempersekutukan Tuhannya,"
+  },
+  {
+   "id": "78:14",
+   "name": "An-Naba",
+   "arabic": "وَأَنزَلْنَا مِنَ ٱلْمُعْصِرَٰتِ مَآءً ثَجَّاجًا",
+   "text": "dan Kami turunkan dari awan, air hujan yang tercurah dengan lebatnya,"
+  },
+  {
+   "id": "23:2",
+   "name": "Al-Mu'minun",
+   "arabic": "ٱلَّذِينَ هُمْ فِى صَلَاتِهِمْ خَٰشِعُونَ",
+   "text": "(yaitu) orang yang khusyuk dalam salatnya,"
+  },
+  {
+   "id": "90:12",
+   "name": "Al-Balad",
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+   "text": "Dan tahukah kamu apakah jalan yang mendaki dan sukar itu?"
+  },
+  {
+   "id": "37:122",
+   "name": "As-Saffat",
+   "arabic": "إِنَّهُمَا مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+   "text": "Sungguh, keduanya termasuk hamba-hamba Kami yang beriman."
+  },
+  {
+   "id": "91:4",
+   "name": "Asy-Syams",
+   "arabic": "وَٱلَّيْلِ إِذَا يَغْشَىٰهَا",
+   "text": "Demi malam apabila menutupinya (gelap gulita)."
+  },
+  {
+   "id": "87:3",
+   "name": "Al-A'la",
+   "arabic": "وَٱلَّذِى قَدَّرَ فَهَدَىٰ",
+   "text": "yang menentukan kadar (masing-masing) dan memberi petunjuk,"
+  },
+  {
+   "id": "74:1",
+   "name": "Al-Muddassir",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ يَٰٓأَيُّهَا ٱلْمُدَّثِّرُ",
+   "text": "Wahai orang yang berkemul (berselimut)!"
+  },
+  {
+   "id": "53:57",
+   "name": "An-Najm",
+   "arabic": "أَزِفَتِ ٱلْـَٔازِفَةُ",
+   "text": "Yang dekat (hari Kiamat) telah makin mendekat."
+  },
+  {
+   "id": "56:30",
+   "name": "Al-Waqi'ah",
+   "arabic": "وَظِلٍّ مَّمْدُودٍ",
+   "text": "dan naungan yang terbentang luas,"
+  },
+  {
+   "id": "75:12",
+   "name": "Al-Qiyamah",
+   "arabic": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمُسْتَقَرُّ",
+   "text": "Hanya kepada Tuhanmu tempat kembali pada hari itu."
+  },
+  {
+   "id": "79:7",
+   "name": "An-Nazi'at",
+   "arabic": "تَتْبَعُهَا ٱلرَّادِفَةُ",
+   "text": "(tiupan pertama) itu diiringi oleh tiupan kedua."
+  },
+  {
+   "id": "54:49",
+   "name": "Al-Qamar",
+   "arabic": "إِنَّا كُلَّ شَىْءٍ خَلَقْنَٰهُ بِقَدَرٍ",
+   "text": "Sungguh, Kami menciptakan segala sesuatu menurut ukuran."
+  },
+  {
+   "id": "110:2",
+   "name": "An-Nasr",
+   "arabic": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا",
+   "text": "dan engkau melihat manusia berbondong-bondong masuk agama Allah."
+  },
+  {
+   "id": "91:5",
+   "name": "Asy-Syams",
+   "arabic": "وَٱلسَّمَآءِ وَمَا بَنَىٰهَا",
+   "text": "Demi langit serta perancangannya (yang menakjubkan)."
+  },
+  {
+   "id": "82:17",
+   "name": "Al-Infitar",
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+   "text": "Dan tahukah kamu apakah hari pembalasan itu?"
+  },
+  {
+   "id": "55:19",
+   "name": "Ar-Rahman",
+   "arabic": "مَرَجَ ٱلْبَحْرَيْنِ يَلْتَقِيَانِ",
+   "text": "Dia membiarkan dua laut mengalir yang (kemudian) keduanya bertemu,"
+  },
+  {
+   "id": "92:13",
+   "name": "Al-Lail",
+   "arabic": "وَإِنَّ لَنَا لَلْـَٔاخِرَةَ وَٱلْأُولَىٰ",
+   "text": "dan sesungguhnya milik Kami lah akhirat dan dunia."
+  },
+  {
+   "id": "96:8",
+   "name": "Al-Alaq",
+   "arabic": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+   "text": "Sungguh, hanya kepada Tuhanmulah tempat kembali(mu)."
+  },
+  {
+   "id": "51:17",
+   "name": "Az-Zariyat",
+   "arabic": "كَانُوا۟ قَلِيلًا مِّنَ ٱلَّيْلِ مَا يَهْجَعُونَ",
+   "text": "mereka sedikit sekali tidur pada waktu malam;"
+  },
+  {
+   "id": "74:15",
+   "name": "Al-Muddassir",
+   "arabic": "ثُمَّ يَطْمَعُ أَنْ أَزِيدَ",
+   "text": "kemudian dia ingin sekali agar Aku menambahnya."
+  },
+  {
+   "id": "92:21",
+   "name": "Al-Lail",
+   "arabic": "وَلَسَوْفَ يَرْضَىٰ",
+   "text": "Dan niscaya kelak dia akan mendapat kesenangan (yang sempurna)."
+  },
+  {
+   "id": "97:5",
+   "name": "Al-Qadr",
+   "arabic": "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+   "text": "Sejahteralah (malam itu) sampai terbit fajar."
+  },
+  {
+   "id": "55:66",
+   "name": "Ar-Rahman",
+   "arabic": "فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ",
+   "text": "Di dalam keduanya (surga itu) ada dua mata air yang memancar."
+  },
+  {
+   "id": "91:3",
+   "name": "Asy-Syams",
+   "arabic": "وَٱلنَّهَارِ إِذَا جَلَّىٰهَا",
+   "text": "Demi siang apabila menampakkannya."
+  },
+  {
+   "id": "3:150",
+   "name": "Ali Imran",
+   "arabic": "بَلِ ٱللَّهُ مَوْلَىٰكُمْ وَهُوَ خَيْرُ ٱلنَّٰصِرِينَ",
+   "text": "Tetapi hanya Allahlah pelindungmu, dan Dia Penolong yang terbaik."
+  },
+  {
+   "id": "26:182",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَزِنُوا۟ بِٱلْقِسْطَاسِ ٱلْمُسْتَقِيمِ",
+   "text": "dan timbanglah dengan timbangan yang benar."
+  },
+  {
+   "id": "84:15",
+   "name": "Al-Insyiqaq",
+   "arabic": "بَلَىٰٓ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرًا",
+   "text": "Tidak demikian, sesungguhnya Tuhannya selalu melihatnya."
+  },
+  {
+   "id": "55:48",
+   "name": "Ar-Rahman",
+   "arabic": "ذَوَاتَآ أَفْنَانٍ",
+   "text": "Kedua surga itu mempunyai aneka pepohonan dan buah-buahan."
+  },
+  {
+   "id": "78:26",
+   "name": "An-Naba",
+   "arabic": "جَزَآءً وِفَاقًا",
+   "text": "sebagai pembalasan yang setimpal."
+  },
+  {
+   "id": "79:41",
+   "name": "An-Nazi'at",
+   "arabic": "فَإِنَّ ٱلْجَنَّةَ هِىَ ٱلْمَأْوَىٰ",
+   "text": "maka sungguh, surgalah tempat tinggal-(nya)."
+  },
+  {
+   "id": "56:24",
+   "name": "Al-Waqi'ah",
+   "arabic": "جَزَآءًۢ بِمَا كَانُوا۟ يَعْمَلُونَ",
+   "text": "Sebagai balasan atas apa yang mereka kerjakan."
+  },
+  {
+   "id": "88:19",
+   "name": "Al-Gasyiyah",
+   "arabic": "وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ",
+   "text": "Dan gunung-gunung bagaimana ditegakkan?"
+  },
+  {
+   "id": "37:117",
+   "name": "As-Saffat",
+   "arabic": "وَءَاتَيْنَٰهُمَا ٱلْكِتَٰبَ ٱلْمُسْتَبِينَ",
+   "text": "Dan Kami berikan kepada keduanya Kitab yang sangat jelas."
+  },
+  {
+   "id": "44:9",
+   "name": "Ad-Dukhan",
+   "arabic": "بَلْ هُمْ فِى شَكٍّ يَلْعَبُونَ",
+   "text": "Tetapi mereka dalam keraguan, mereka bermain-main."
+  },
+  {
+   "id": "74:30",
+   "name": "Al-Muddassir",
+   "arabic": "عَلَيْهَا تِسْعَةَ عَشَرَ",
+   "text": "Di atasnya ada sembilan belas (malaikat penjaga)."
+  },
+  {
+   "id": "85:14",
+   "name": "Al-Buruj",
+   "arabic": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+   "text": "Dan Dialah Yang Maha Pengampun, Maha Pengasih,"
+  },
+  {
+   "id": "75:21",
+   "name": "Al-Qiyamah",
+   "arabic": "وَتَذَرُونَ ٱلْـَٔاخِرَةَ",
+   "text": "dan mengabaikan (kehidupan) akhirat."
+  },
+  {
+   "id": "95:3",
+   "name": "At-Tin",
+   "arabic": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ",
+   "text": "Dan demi negeri (Mekkah) yang aman ini."
+  },
+  {
+   "id": "85:3",
+   "name": "Al-Buruj",
+   "arabic": "وَشَاهِدٍ وَمَشْهُودٍ",
+   "text": "Demi yang menyaksikan dan yang disaksikan."
+  },
+  {
+   "id": "88:20",
+   "name": "Al-Gasyiyah",
+   "arabic": "وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ",
+   "text": "Dan bumi bagaimana dihamparkan?"
+  },
+  {
+   "id": "37:154",
+   "name": "As-Saffat",
+   "arabic": "مَا لَكُمْ كَيْفَ تَحْكُمُونَ",
+   "text": "Mengapa kamu ini? Bagaimana (caranya) kamu menetapkan?"
+  },
+  {
+   "id": "83:28",
+   "name": "Al-Mutaffifin",
+   "arabic": "عَيْنًا يَشْرَبُ بِهَا ٱلْمُقَرَّبُونَ",
+   "text": "(yaitu) mata air yang diminum oleh mereka yang dekat (kepada Allah)."
+  },
+  {
+   "id": "56:27",
+   "name": "Al-Waqi'ah",
+   "arabic": "وَأَصْحَٰبُ ٱلْيَمِينِ مَآ أَصْحَٰبُ ٱلْيَمِينِ",
+   "text": "Dan golongan kanan, alangkah mulianya golongan kanan itu."
+  },
+  {
+   "id": "73:1",
+   "name": "Al-Muzzammil",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ يَٰٓأَيُّهَا ٱلْمُزَّمِّلُ",
+   "text": "Wahai orang yang berselimut (Muhammad)!"
+  },
+  {
+   "id": "68:4",
+   "name": "Al-Qalam",
+   "arabic": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ",
+   "text": "Dan sesungguhnya engkau benar-benar, berbudi pekerti yang luhur."
+  },
+  {
+   "id": "37:182",
+   "name": "As-Saffat",
+   "arabic": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "text": "Dan segala puji bagi Allah Tuhan seluruh alam."
+  },
+  {
+   "id": "75:15",
+   "name": "Al-Qiyamah",
+   "arabic": "وَلَوْ أَلْقَىٰ مَعَاذِيرَهُۥ",
+   "text": "dan meskipun dia mengemukakan alasan-alasannya."
+  },
+  {
+   "id": "87:1",
+   "name": "Al-A'la",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى",
+   "text": "Sucikanlah nama Tuhanmu Yang Mahatinggi,"
+  },
+  {
+   "id": "89:1",
+   "name": "Al-Fajr",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْفَجْرِ",
+   "text": "Demi fajar,"
+  },
+  {
+   "id": "19:3",
+   "name": "Maryam",
+   "arabic": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
+   "text": "(yaitu) ketika dia berdoa kepada Tuhannya dengan suara yang lembut."
+  },
+  {
+   "id": "37:146",
+   "name": "As-Saffat",
+   "arabic": "وَأَنۢبَتْنَا عَلَيْهِ شَجَرَةً مِّن يَقْطِينٍ",
+   "text": "Kemudian untuk dia Kami tumbuhkan sebatang pohon dari jenis labu."
+  },
+  {
+   "id": "103:1",
+   "name": "Al-Asr",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْعَصْرِ",
+   "text": "Demi masa."
+  },
+  {
+   "id": "18:3",
+   "name": "Al-Kahf",
+   "arabic": "مَّٰكِثِينَ فِيهِ أَبَدًا",
+   "text": "Mereka kekal di dalamnya untuk selama-lamanya."
+  },
+  {
+   "id": "23:31",
+   "name": "Al-Mu'minun",
+   "arabic": "ثُمَّ أَنشَأْنَا مِنۢ بَعْدِهِمْ قَرْنًا ءَاخَرِينَ",
+   "text": "Kemudian setelah mereka, Kami ciptakan umat yang lain (kaum 'Ād)."
+  },
+  {
+   "id": "78:15",
+   "name": "An-Naba",
+   "arabic": "لِّنُخْرِجَ بِهِۦ حَبًّا وَنَبَاتًا",
+   "text": "untuk Kami tumbuhkan dengan air itu biji-bijian dan tanam-tanaman,"
+  },
+  {
+   "id": "18:89",
+   "name": "Al-Kahf",
+   "arabic": "ثُمَّ أَتْبَعَ سَبَبًا",
+   "text": "Kemudian dia menempuh suatu jalan (yang lain)."
+  },
+  {
+   "id": "91:2",
+   "name": "Asy-Syams",
+   "arabic": "وَٱلْقَمَرِ إِذَا تَلَىٰهَا",
+   "text": "Demi bulan apabila mengiringinya."
+  },
+  {
+   "id": "56:80",
+   "name": "Al-Waqi'ah",
+   "arabic": "تَنزِيلٌ مِّن رَّبِّ ٱلْعَٰلَمِينَ",
+   "text": "Diturunkan dari Tuhan seluruh alam."
+  },
+  {
+   "id": "90:15",
+   "name": "Al-Balad",
+   "arabic": "يَتِيمًا ذَا مَقْرَبَةٍ",
+   "text": "(kepada) anak yatim yang ada hubungan kerabat,"
+  },
+  {
+   "id": "83:19",
+   "name": "Al-Mutaffifin",
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا عِلِّيُّونَ",
+   "text": "Dan tahukah engkau apakah 'Illiyyīn itu?"
+  },
+  {
+   "id": "56:21",
+   "name": "Al-Waqi'ah",
+   "arabic": "وَلَحْمِ طَيْرٍ مِّمَّا يَشْتَهُونَ",
+   "text": "dan daging burung apa pun yang mereka inginkan."
+  },
+  {
+   "id": "70:19",
+   "name": "Al-Ma'arij",
+   "arabic": "إِنَّ ٱلْإِنسَٰنَ خُلِقَ هَلُوعًا",
+   "text": "Sungguh, manusia diciptakan bersifat suka mengeluh."
+  },
+  {
+   "id": "69:48",
+   "name": "Al-Haqqah",
+   "arabic": "وَإِنَّهُۥ لَتَذْكِرَةٌ لِّلْمُتَّقِينَ",
+   "text": "Dan sungguh, Al-Qur`an itu pelajaran bagi orang-orang yang bertakwa."
+  },
+  {
+   "id": "52:15",
+   "name": "At-Tur",
+   "arabic": "أَفَسِحْرٌ هَٰذَآ أَمْ أَنتُمْ لَا تُبْصِرُونَ",
+   "text": "Maka apakah ini sihir? Ataukah kamu tidak melihat?"
+  },
+  {
+   "id": "89:14",
+   "name": "Al-Fajr",
+   "arabic": "إِنَّ رَبَّكَ لَبِٱلْمِرْصَادِ",
+   "text": "sungguh, Tuhanmu benar-benar mengawasi."
+  },
+  {
+   "id": "83:9",
+   "name": "Al-Mutaffifin",
+   "arabic": "كِتَٰبٌ مَّرْقُومٌ",
+   "text": "(Yaitu) Kitab yang berisi catatan (amal)."
+  },
+  {
+   "id": "71:17",
+   "name": "Nuh",
+   "arabic": "وَٱللَّهُ أَنۢبَتَكُم مِّنَ ٱلْأَرْضِ نَبَاتًا",
+   "text": "Dan Allah menumbuhkan kamu dari tanah, tumbuh (berangsur-angsur),"
+  },
+  {
+   "id": "37:181",
+   "name": "As-Saffat",
+   "arabic": "وَسَلَٰمٌ عَلَى ٱلْمُرْسَلِينَ",
+   "text": "Dan selamat sejahtera bagi para rasul."
+  },
+  {
+   "id": "20:79",
+   "name": "Taha",
+   "arabic": "وَأَضَلَّ فِرْعَوْنُ قَوْمَهُۥ وَمَا هَدَىٰ",
+   "text": "Dan Fir'aun telah menyesatkan kaumnya dan tidak memberi petunjuk."
+  },
+  {
+   "id": "86:2",
+   "name": "At-Tariq",
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ",
+   "text": "Dan tahukah kamu apakah yang datang pada malam hari itu?"
+  },
+  {
+   "id": "56:44",
+   "name": "Al-Waqi'ah",
+   "arabic": "لَّا بَارِدٍ وَلَا كَرِيمٍ",
+   "text": "tidak sejuk dan tidak menyenangkan."
+  },
+  {
+   "id": "86:1",
+   "name": "At-Tariq",
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلسَّمَآءِ وَٱلطَّارِقِ",
+   "text": "Demi langit dan yang datang pada malam hari."
+  },
+  {
+   "id": "97:3",
+   "name": "Al-Qadr",
+   "arabic": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+   "text": "Malam kemuliaan itu lebih baik daripada seribu bulan."
+  },
+  {
+   "id": "74:53",
+   "name": "Al-Muddassir",
+   "arabic": "كَلَّا بَل لَّا يَخَافُونَ ٱلْـَٔاخِرَةَ",
+   "text": "Tidak! Sebenarnya mereka tidak takut kepada akhirat."
+  },
+  {
+   "id": "86:14",
+   "name": "At-Tariq",
+   "arabic": "وَمَا هُوَ بِٱلْهَزْلِ",
+   "text": "dan (Al-Qur`an) itu bukanlah senda gurauan."
+  },
+  {
+   "id": "55:10",
+   "name": "Ar-Rahman",
+   "arabic": "وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ",
+   "text": "Dan bumi telah dibentangkan-Nya untuk makhluk(-Nya)."
+  },
+  {
+   "id": "53:62",
+   "name": "An-Najm",
+   "arabic": "فَٱسْجُدُوا۟ لِلَّهِ وَٱعْبُدُوا۟",
+   "text": "Maka bersujudlah kepada Allah dan sembahlah (Dia)!"
+  },
+  {
+   "id": "26:220",
+   "name": "Asy-Syu'ara",
+   "arabic": "إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+   "text": "Sungguh, Dia Maha Mendengar, Maha Mengetahui."
+  },
+  {
+   "id": "56:34",
+   "name": "Al-Waqi'ah",
+   "arabic": "وَفُرُشٍ مَّرْفُوعَةٍ",
+   "text": "dan kasur-kasur yang tebal lagi empuk."
+  },
+  {
+   "id": "20:30",
+   "name": "Taha",
+   "arabic": "هَٰرُونَ أَخِى",
+   "text": "(yaitu) Harun, saudaraku."
+  },
+  {
+   "id": "79:15",
+   "name": "An-Nazi'at",
+   "arabic": "هَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+   "text": "Sudahkah sampai kepadamu (Muhammad) kisah Musa?"
+  },
+  {
+   "id": "37:4",
+   "name": "As-Saffat",
+   "arabic": "إِنَّ إِلَٰهَكُمْ لَوَٰحِدٌ",
+   "text": "sungguh, Tuhanmu benar-benar Esa."
+  },
+  {
+   "id": "26:90",
+   "name": "Asy-Syu'ara",
+   "arabic": "وَأُزْلِفَتِ ٱلْجَنَّةُ لِلْمُتَّقِينَ",
+   "text": "dan surga didekatkan kepada orang-orang yang bertakwa,"
+  },
+  {
+   "id": "70:35",
+   "name": "Al-Ma'arij",
+   "arabic": "أُو۟لَٰٓئِكَ فِى جَنَّٰتٍ مُّكْرَمُونَ",
+   "text": "Mereka itu dimuliakan di dalam surga."
+  },
+  {
+   "id": "56:59",
+   "name": "Al-Waqi'ah",
+   "arabic": "ءَأَنتُمْ تَخْلُقُونَهُۥٓ أَمْ نَحْنُ ٱلْخَٰلِقُونَ",
+   "text": "Kamukah yang menciptakannya, ataukah Kami penciptanya?"
+  },
+  {
+   "id": "11:22",
+   "name": "Hud",
+   "arabic": "لَا جَرَمَ أَنَّهُمْ فِى ٱلْـَٔاخِرَةِ هُمُ ٱلْأَخْسَرُونَ",
+   "text": "Pasti mereka itu (menjadi) orang yang paling rugi di akhirat."
+  },
+  {
+   "id": "79:2",
+   "name": "An-Nazi'at",
+   "arabic": "وَٱلنَّٰشِطَٰتِ نَشْطًا",
+   "text": "Demi (malaikat) yang mencabut (nyawa) dengan lemah lembut."
+  },
+  {
+   "id": "23:58",
+   "name": "Al-Mu'minun",
+   "arabic": "وَٱلَّذِينَ هُم بِـَٔايَٰتِ رَبِّهِمْ يُؤْمِنُونَ",
+   "text": "dan mereka yang beriman dengan tanda-tanda (kekuasaan) Tuhannya,"
+  },
+  {
+   "id": "80:31",
+   "name": "Abasa",
+   "arabic": "وَفَٰكِهَةً وَأَبًّا",
+   "text": "dan buah-buahan serta rerumputan."
+  },
+  {
+   "id": "55:3",
+   "name": "Ar-Rahman",
+   "arabic": "خَلَقَ ٱلْإِنسَٰنَ",
+   "text": "Dia menciptakan manusia,"
+  },
+  {
+   "id": "82:18",
+   "name": "Al-Infitar",
+   "arabic": "ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+   "text": "Sekali lagi, tahukah kamu apakah hari pembalasan itu?"
+  },
+  {
+   "id": "90:2",
+   "name": "Al-Balad",
+   "arabic": "وَأَنتَ حِلٌّۢ بِهَٰذَا ٱلْبَلَدِ",
+   "text": "Dan engkau (Muhammad), bertempat di negeri (Mekkah) ini."
+  },
+  {
+   "id": "93:5",
+   "name": "Ad-Duha",
+   "arabic": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+   "text": "Dan sungguh, kelak Tuhanmu pasti memberikan karunia-Nya kepadamu, sehingga engkau menjadi puas."
+  }
+ ],
+ "extras": [
+  {
+   "id": "sela-4-14",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Ajak seseorang merayakan kemajuan kecilmu.",
+   "en": "Invite someone to celebrate your progress.",
+   "sourceCode": 4,
+   "moods": [
+    7
+   ]
+  },
+  {
+   "id": "sela-4-0",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Kirim satu pesan kepada orang yang kamu percaya.",
+   "en": "Send a message to someone you trust.",
+   "sourceCode": 4,
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "sela-3-8",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Apa yang hari ini biasa, dulu mungkin pernah kamu harapkan.",
+   "en": "What feels ordinary today may once have been a wish.",
+   "sourceCode": 3,
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "sela-2-10",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Tidak semua urusan harus selesai malam ini.",
+   "en": "Some things can wait until morning.",
+   "sourceCode": 2,
+   "moods": [
+    5
+   ]
+  },
+  {
+   "id": "sela-4-5",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Tanyakan satu hal yang masih membuatmu ragu.",
+   "en": "Ask about one thing you are still unsure of.",
+   "sourceCode": 4,
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "b-20:17:17",
+   "name": "Amsal 17:17",
+   "arabic": "",
+   "text": "Sahabat mengasihi setiap waktu dan menjadi saudara saat susah.",
+   "en": "A friend is loving at all times, and becomes a brother in times of trouble.",
+   "sourceCode": 1,
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "sela-3-4",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Ke mana waktumu pergi, di situlah prioritasmu terlihat.",
+   "en": "Where your time goes reveals your priorities.",
+   "sourceCode": 3,
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "sela-4-13",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Buat satu rencana kecil yang hanya untukmu.",
+   "en": "Make one small plan just for yourself.",
+   "sourceCode": 4,
+   "moods": [
+    6
+   ]
+  },
+  {
+   "id": "b-19:119:105",
+   "name": "Mazmur 119:105",
+   "arabic": "",
+   "text": "Firman-Mu menerangi kakiku, senantiasa menyinari jalanku.",
+   "en": "Your word is a light for my feet, ever shining on my way.",
+   "sourceCode": 1,
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "b-45:12:21",
+   "name": "Roma 12:21",
+   "arabic": "",
+   "text": "Jangan kalah oleh kejahatan. Kalahkan kejahatan dengan kebaikan.",
+   "en": "Do not let evil overcome you, but overcome evil by good.",
+   "sourceCode": 1,
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "sela-3-0",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Kesedihan sering menunjukkan apa yang berharga bagi kita.",
+   "en": "Grief often reveals what we hold dear.",
+   "sourceCode": 3,
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "sela-4-2",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Tulis yang kamu cemaskan. Lingkari yang bisa kamu lakukan.",
+   "en": "Write down your worries. Circle what you can act on.",
+   "sourceCode": 4,
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "sela-3-2",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Yang kita bayangkan belum tentu yang sedang kita hadapi.",
+   "en": "What we imagine may differ from what we face.",
+   "sourceCode": 3,
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "sela-2-8",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Ada banyak kebaikan kecil yang luput saat kita terburu-buru.",
+   "en": "In a hurry, we miss so many little kindnesses.",
+   "sourceCode": 2,
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "sela-3-14",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Kebahagiaan kecil layak mendapat perhatian penuh.",
+   "en": "Small joys deserve our full attention.",
+   "sourceCode": 3,
+   "moods": [
+    7
+   ]
+  },
+  {
+   "id": "sela-3-11",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Berhenti sejenak dapat mengubah cara kita melihat masalah.",
+   "en": "A pause can change how we see a problem.",
+   "sourceCode": 3,
+   "moods": [
+    5
+   ]
+  },
+  {
+   "id": "sela-3-3",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Di antara kejadian dan tanggapan, ada waktu untuk memilih.",
+   "en": "Between an event and a response, we can choose.",
+   "sourceCode": 3,
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "b-52:5:16",
+   "name": "1 Tesalonika 5:16",
+   "arabic": "",
+   "text": "Bersukacitalah setiap saat.",
+   "en": "Have joy at all times.",
+   "sourceCode": 1,
+   "moods": [
+    7
+   ]
+  },
+  {
+   "id": "sela-2-6",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Jalan yang panjang pun bisa ditempuh pelan-pelan.",
+   "en": "Even a long road can be walked slowly.",
+   "sourceCode": 2,
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "b-62:4:19",
+   "name": "1 Yohanes 4:19",
+   "arabic": "",
+   "text": "Kita mampu mengasihi karena Ia lebih dahulu mengasihi kita.",
+   "en": "We have the power of loving, because he first had love for us.",
+   "sourceCode": 1,
+   "moods": [
+    6
+   ]
+  },
+  {
+   "id": "b-19:150:6",
+   "name": "Mazmur 150:6",
+   "arabic": "",
+   "text": "Biarlah semua yang bernapas memuji Tuhan. Terpujilah Tuhan.",
+   "en": "Let everything which has breath give praise to the Lord. Let the Lord be praised.",
+   "sourceCode": 1,
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "sela-4-4",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Coba satu pilihan kecil sebelum membuat keputusan besar.",
+   "en": "Try a small choice before making a big decision.",
+   "sourceCode": 4,
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "sela-2-15",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Nikmati dulu momen ini sebelum mengabadikannya.",
+   "en": "Enjoy the moment before you capture it.",
+   "sourceCode": 2,
+   "moods": [
+    7
+   ]
+  },
+  {
+   "id": "sela-3-13",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Melepas juga berarti menerima bahwa kita pernah peduli.",
+   "en": "Letting go means accepting that we once cared.",
+   "sourceCode": 3,
+   "moods": [
+    6
+   ]
+  },
+  {
+   "id": "sela-3-5",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Tidak tahu adalah awal yang jujur untuk belajar.",
+   "en": "Not knowing is an honest place to start learning.",
+   "sourceCode": 3,
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "sela-4-1",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Pilih satu hal yang terasa mungkin dilakukan hari ini.",
+   "en": "Choose one thing that feels possible today.",
+   "sourceCode": 4,
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "sela-2-1",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Ada hari ketika ditemani lebih berarti daripada diberi nasihat.",
+   "en": "Some days, company helps more than advice.",
+   "sourceCode": 2,
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "sela-4-15",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Catat satu momen yang ingin kamu ingat kelak.",
+   "en": "Write down a moment you want to remember.",
+   "sourceCode": 4,
+   "moods": [
+    7
+   ]
+  },
+  {
+   "id": "sela-4-7",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Ulangi langkah kecil yang kemarin berhasil.",
+   "en": "Repeat the small step that worked yesterday.",
+   "sourceCode": 4,
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "sela-4-11",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Ambil jeda sebelum tenagamu benar-benar habis.",
+   "en": "Take a break before you run out of energy.",
+   "sourceCode": 4,
+   "moods": [
+    5
+   ]
+  },
+  {
+   "id": "sela-3-6",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Kebiasaan kecil menunjukkan apa yang sungguh kita hargai.",
+   "en": "Small habits reveal what we truly value.",
+   "sourceCode": 3,
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "sela-3-15",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Satu percakapan tulus bisa mengubah arti sebuah hari.",
+   "en": "One honest conversation can change an entire day.",
+   "sourceCode": 3,
+   "moods": [
+    7
+   ]
+  },
+  {
+   "id": "sela-4-6",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Lima menit hari ini cukup untuk memulai.",
+   "en": "Five minutes today is enough to begin.",
+   "sourceCode": 4,
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "sela-2-12",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Kamu boleh merindukan seseorang dan tetap melanjutkan hidup.",
+   "en": "You can miss someone and still move forward.",
+   "sourceCode": 2,
+   "moods": [
+    6
+   ]
+  },
+  {
+   "id": "b-19:4:8",
+   "name": "Mazmur 4:8",
+   "arabic": "",
+   "text": "Aku berbaring dengan tenang, sebab hanya Engkau, Tuhan, yang menjagaku.",
+   "en": "I will take my rest on my bed in peace, because you only, Lord, keep me safe.",
+   "sourceCode": 1,
+   "moods": [
+    5
+   ]
+  },
+  {
+   "id": "sela-2-14",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Kabar baik terasa lebih hangat saat dibagi.",
+   "en": "Good news feels warmer when shared.",
+   "sourceCode": 2,
+   "moods": [
+    7
+   ]
+  },
+  {
+   "id": "b-20:3:5",
+   "name": "Amsal 3:5",
+   "arabic": "",
+   "text": "Berharaplah penuh kepada Allah, jangan bersandar pada akalmu sendiri.",
+   "en": "Put all your hope in God, not looking to your reason for support.",
+   "sourceCode": 1,
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "sela-3-12",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Akhir sebuah hubungan tidak menghapus arti yang pernah ada.",
+   "en": "An ending cannot erase what a relationship meant.",
+   "sourceCode": 3,
+   "moods": [
+    6
+   ]
+  },
+  {
+   "id": "sela-2-7",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Mulailah dari bagian yang kamu pahami.",
+   "en": "Start with the part you understand.",
+   "sourceCode": 2,
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "b-40:11:28",
+   "name": "Matius 11:28",
+   "arabic": "",
+   "text": "Datanglah kepada-Ku, hai yang berbeban berat. Aku akan memberimu kelegaan.",
+   "en": "Come to me, all you who are troubled and weighted down with care, and I will give you rest.",
+   "sourceCode": 1,
+   "moods": [
+    5
+   ]
+  },
+  {
+   "id": "sela-3-1",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Kita tidak harus memahami semua yang kita rasakan hari ini.",
+   "en": "We need not understand every feeling today.",
+   "sourceCode": 3,
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "sela-2-0",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Hari yang berat pun boleh diakhiri dengan lembut.",
+   "en": "Even a hard day can end gently.",
+   "sourceCode": 2,
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "sela-2-9",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Sebut satu nama yang membuat harimu lebih ringan.",
+   "en": "Name someone who made today a little easier.",
+   "sourceCode": 2,
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "sela-4-8",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Ucapkan terima kasih selagi kamu ingat alasannya.",
+   "en": "Say thanks while the reason is fresh.",
+   "sourceCode": 4,
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "b-40:5:4",
+   "name": "Matius 5:4",
+   "arabic": "",
+   "text": "Berbahagialah yang berdukacita, sebab mereka akan dihibur.",
+   "en": "Happy are those who are sad: for they will be comforted.",
+   "sourceCode": 1,
+   "moods": [
+    0
+   ]
+  },
+  {
+   "id": "b-50:4:4",
+   "name": "Filipi 4:4",
+   "arabic": "",
+   "text": "Bersukacitalah selalu dalam Tuhan. Sekali lagi, bersukacitalah.",
+   "en": "Be glad in the Lord at all times: again I say, Be glad.",
+   "sourceCode": 1,
+   "moods": [
+    7
+   ]
+  },
+  {
+   "id": "sela-4-3",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Mulai dengan satu langkah yang ada dalam kendalimu.",
+   "en": "Start with one step you can control.",
+   "sourceCode": 4,
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "b-19:37:5",
+   "name": "Mazmur 37:5",
+   "arabic": "",
+   "text": "Serahkan hidupmu kepada Tuhan dan percayalah kepada-Nya. Ia akan bertindak.",
+   "en": "Put your life in the hands of the Lord; have faith in him and he will do it.",
+   "sourceCode": 1,
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "sela-2-4",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Kadang arah baru terlihat setelah kita berhenti sebentar.",
+   "en": "Sometimes a pause brings the path into view.",
+   "sourceCode": 2,
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "b-19:56:3",
+   "name": "Mazmur 56:3",
+   "arabic": "",
+   "text": "Saat aku takut, aku akan percaya kepada-Mu.",
+   "en": "In the time of my fear, I will have faith in you.",
+   "sourceCode": 1,
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "sela-2-2",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Tidak semua yang kamu khawatirkan akan terjadi.",
+   "en": "Not every worry will come true.",
+   "sourceCode": 2,
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "sela-2-5",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Pilih satu hal yang ingin kamu jaga hari ini.",
+   "en": "Choose one thing you want to protect today.",
+   "sourceCode": 2,
+   "moods": [
+    2
+   ]
+  },
+  {
+   "id": "b-20:16:3",
+   "name": "Amsal 16:3",
+   "arabic": "",
+   "text": "Serahkan pekerjaanmu kepada Tuhan, maka niatmu akan diteguhkan.",
+   "en": "Put your works into the hands of the Lord, and your purposes will be made certain.",
+   "sourceCode": 1,
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "b-19:147:3",
+   "name": "Mazmur 147:3",
+   "arabic": "",
+   "text": "Ia memulihkan yang patah hati dan membalut luka mereka.",
+   "en": "He makes the broken-hearted well, and puts oil on their wounds.",
+   "sourceCode": 1,
+   "moods": [
+    6
+   ]
+  },
+  {
+   "id": "sela-3-7",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Ketekunan juga berarti tahu kapan perlu mengubah cara.",
+   "en": "Persistence includes knowing when to change course.",
+   "sourceCode": 3,
+   "moods": [
+    3
+   ]
+  },
+  {
+   "id": "sela-4-10",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Pilih satu tugas yang bisa menunggu sampai besok.",
+   "en": "Pick one task that can wait until tomorrow.",
+   "sourceCode": 4,
+   "moods": [
+    5
+   ]
+  },
+  {
+   "id": "sela-2-3",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Kamu punya waktu untuk menjawab setelah pikiranmu tenang.",
+   "en": "You can answer once your thoughts have settled.",
+   "sourceCode": 2,
+   "moods": [
+    1
+   ]
+  },
+  {
+   "id": "sela-3-9",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Cukup terasa ketika kita berhenti membandingkan.",
+   "en": "We notice what is enough when we stop comparing.",
+   "sourceCode": 3,
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "sela-2-13",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Beri dirimu waktu untuk terbiasa dengan hari yang berbeda.",
+   "en": "Give yourself time to grow used to a different day.",
+   "sourceCode": 2,
+   "moods": [
+    6
+   ]
+  },
+  {
+   "id": "b-19:136:1",
+   "name": "Mazmur 136:1",
+   "arabic": "",
+   "text": "Pujilah Tuhan sebab Ia baik. Kasih setia-Nya kekal.",
+   "en": "O give praise to the Lord, for he is good: for his mercy is unchanging for ever.",
+   "sourceCode": 1,
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "sela-3-10",
+   "name": "Filosofi",
+   "arabic": "",
+   "text": "Batas yang kita tetapkan memberi ruang bagi hal yang penting.",
+   "en": "Boundaries make room for what matters.",
+   "sourceCode": 3,
+   "moods": [
+    5
+   ]
+  },
+  {
+   "id": "sela-2-11",
+   "name": "Umum",
+   "arabic": "",
+   "text": "Sisakan sedikit tenaga untuk dirimu sendiri.",
+   "en": "Save a little energy for yourself.",
+   "sourceCode": 2,
+   "moods": [
+    5
+   ]
+  },
+  {
+   "id": "sela-4-9",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Bagikan satu kebaikan yang pernah kamu terima.",
+   "en": "Pass on a kindness you once received.",
+   "sourceCode": 4,
+   "moods": [
+    4
+   ]
+  },
+  {
+   "id": "sela-4-12",
+   "name": "Motivasi",
+   "arabic": "",
+   "text": "Kembali lakukan satu hal yang dulu kamu sukai.",
+   "en": "Return to something you used to enjoy.",
+   "sourceCode": 4,
+   "moods": [
+    6
+   ]
+  }
+ ]
+}

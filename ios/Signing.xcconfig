@@ -1,0 +1,2 @@
+// Personal signing settings are optional for simulator and AltStore builds.
+#include? "LocalSigning.xcconfig"
